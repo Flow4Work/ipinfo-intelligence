@@ -1,0 +1,116 @@
+{
+  "collectedAt": "2026-12-22",
+  "period": "2026-11",
+  "source": "https://vaneform.com/e/ipinfo-io",
+  "crosscheck": "https://www.similarweb.com/website/ipinfo.io/",
+  "kind": "external estimate",
+  "notes": "Traffic and channel mix are third-party estimates (Vaneform), not analytics data. Previous month is derived from the month-over-month change when not separately published.",
+  "months": [
+    {
+      "period": "2026-10",
+      "visits": 1995351,
+      "mom": 0
+    },
+    {
+      "period": "2026-11",
+      "visits": 2060000,
+      "mom": 3.24
+    }
+  ],
+  "channels": [
+    [
+      "Direct",
+      "직접 방문",
+      67.2
+    ],
+    [
+      "Search",
+      "검색",
+      17.9
+    ],
+    [
+      "Generative AI",
+      "생성형 AI",
+      5.5
+    ],
+    [
+      "Referrals",
+      "추천 링크",
+      5
+    ],
+    [
+      "Social",
+      "소셜",
+      2
+    ],
+    [
+      "Paid search",
+      "유료 검색",
+      1.4
+    ],
+    [
+      "Email",
+      "이메일",
+      0.7
+    ],
+    [
+      "Display ads",
+      "디스플레이 광고",
+      0.3
+    ],
+    [
+      "Affiliate",
+      "제휴",
+      0
+    ]
+  ],
+  "countries": [
+    [
+      "United States",
+      "미국",
+      21.2
+    ],
+    [
+      "China",
+      "중국",
+      9.9
+    ],
+    [
+      "Russia",
+      "러시아",
+      6.7
+    ],
+    [
+      "Germany",
+      "독일",
+      5.9
+    ],
+    [
+      "India",
+      "인도",
+      4.9
+    ],
+    [
+      "Others",
+      "기타",
+      51.4
+    ]
+  ],
+  "engagement": {
+    "durationSeconds": 134,
+    "pagesPerVisit": 2.61,
+    "bounceRate": 48.02
+  },
+  "funnelSource": "https://ipinfo.applytojob.com/apply/7SZnLx5aWO/Senior-Product-Manager",
+  "terms": "https://ipinfo.io/pricing",
+  "semrush": {
+    "status": "unavailable",
+    "url": "https://www.semrush.com/website/ipinfo.io/overview/"
+  },
+  "targets": {
+    "visits": 2300000,
+    "bounceRate": 43,
+    "referralAI": 8
+  },
+  "baselineVisits": 2060000
+}

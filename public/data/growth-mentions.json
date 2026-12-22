@@ -1,0 +1,682 @@
+{
+  "checkedAt": "2026-12-22",
+  "contentPages": [
+    [
+      "IP Data Intelligence for Developers & Enterprises | IPinfo",
+      "개발자·기업용 IP 데이터 인텔리전스 홈",
+      "https://ipinfo.io/"
+    ],
+    [
+      "Flexible pricing for the most accurate IP data | IPinfo",
+      "요금제 페이지 (Lite/Core/Plus/Max/Enterprise 비교표)",
+      "https://ipinfo.io/pricing"
+    ],
+    [
+      "Our Products & Pricing | IPinfo",
+      "전체 제품 소개 및 샘플 API 응답",
+      "https://ipinfo.io/products"
+    ],
+    [
+      "IPinfo Lite: The Most Accurate Free IP Geolocation API & Database | IPinfo",
+      "무료 IPinfo Lite 제품 페이지",
+      "https://ipinfo.io/lite"
+    ],
+    [
+      "IPinfo Max: Residential Proxy Detection API | IPinfo",
+      "IPinfo Max(레지덴셜 프록시 탐지) 제품 페이지",
+      "https://ipinfo.io/products/max"
+    ],
+    [
+      "Enterprise IP Intelligence at Scale | IPinfo",
+      "엔터프라이즈 IP 인텔리전스 페이지",
+      "https://ipinfo.io/enterprise"
+    ],
+    [
+      "Compare IPinfo to Other IP Data Providers | IPinfo",
+      "경쟁사 비교 페이지 (MaxMind, IP2Location, Digital Element)",
+      "https://ipinfo.io/compare"
+    ],
+    [
+      "IP Data Integrations & 3rd Party Solutions | IPinfo.io",
+      "통합(연동) 디렉터리 페이지",
+      "https://ipinfo.io/integrations"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "MaxMind",
+      "price": "Pay-per-query from $0.0001 (Country) to $0.002 (Insights); databases $34.83–$148/mo (annual billed)",
+      "free": [
+        "The incumbent GeoIP2/GeoLite2 database and web-service vendor plus minFraud; IPinfo's own compare page is built around switching from it.",
+        "GeoIP2/GeoLite2 데이터베이스·웹서비스와 minFraud를 보유한 업계 대표주자. IPinfo의 비교 페이지 자체가 이 회사에서 갈아타는 것을 겨냥한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.maxmind.com/en/pricing",
+      "note": [
+        "The incumbent GeoIP2/GeoLite2 database and web-service vendor plus minFraud; IPinfo's own compare page is built around switching from it.",
+        "GeoIP2/GeoLite2 데이터베이스·웹서비스와 minFraud를 보유한 업계 대표주자. IPinfo의 비교 페이지 자체가 이 회사에서 갈아타는 것을 겨냥한다."
+      ]
+    },
+    {
+      "name": "IP2Location",
+      "price": "From $980/yr (DB1 IP-Country, site licence); DB10 $15,980/yr",
+      "free": [
+        "Large catalogue of IP2Location/IP2Proxy databases (38 databases per IPinfo's comparison) plus web service; IPinfo runs a dedicated comparison page.",
+        "IP2Location·IP2Proxy 데이터베이스를 다수 보유(IPinfo 비교 페이지 기준 38종)하고 웹서비스도 제공. IPinfo가 전용 비교 페이지를 운영한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.ip2location.com/buy-online",
+      "note": [
+        "Large catalogue of IP2Location/IP2Proxy databases (38 databases per IPinfo's comparison) plus web service; IPinfo runs a dedicated comparison page.",
+        "IP2Location·IP2Proxy 데이터베이스를 다수 보유(IPinfo 비교 페이지 기준 38종)하고 웹서비스도 제공. IPinfo가 전용 비교 페이지를 운영한다."
+      ]
+    },
+    {
+      "name": "Digital Element",
+      "price": "—",
+      "free": [
+        "25+ year enterprise IP geolocation specialist (NetAcuity) marketing a 'NAT Detector'; IPinfo publishes a comparison page against it.",
+        "25년 이상 된 엔터프라이즈 IP 지오로케이션 전문 기업(NetAcuity)으로 'NAT Detector'를 홍보. IPinfo가 이 회사를 겨냥한 비교 페이지를 게시한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ipinfo.io/compare",
+      "note": [
+        "25+ year enterprise IP geolocation specialist (NetAcuity) marketing a 'NAT Detector'; IPinfo publishes a comparison page against it.",
+        "25년 이상 된 엔터프라이즈 IP 지오로케이션 전문 기업(NetAcuity)으로 'NAT Detector'를 홍보. IPinfo가 이 회사를 겨냥한 비교 페이지를 게시한다."
+      ]
+    },
+    {
+      "name": "IPGeolocation.io",
+      "price": "Free; Starter $19/mo (150K credits); Plus $49; Pro $79; Business $129; Premium $249; Enterprise custom",
+      "free": [
+        "Developer-focused IP geolocation API with a free tier and credit-based self-serve plans; search-heavy acquisition.",
+        "무료 티어와 크레딧 기반 셀프서브 요금제를 갖춘 개발자 중심 IP 지오로케이션 API로, 검색 유입 비중이 높다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ipgeolocation.io/pricing.html",
+      "note": [
+        "Developer-focused IP geolocation API with a free tier and credit-based self-serve plans; search-heavy acquisition.",
+        "무료 티어와 크레딧 기반 셀프서브 요금제를 갖춘 개발자 중심 IP 지오로케이션 API로, 검색 유입 비중이 높다."
+      ]
+    },
+    {
+      "name": "ipdata",
+      "price": "Free ($0 forever); Startup $50/mo billed yearly (50K req/day); $120/mo billed yearly (100K/day); Enterprise custom",
+      "free": [
+        "IP geolocation API bundling anonymity detection, threat blocklists and reputation scores; generous free tier, direct-traffic-heavy brand.",
+        "익명화 탐지, 위협 차단 목록, 평판 점수를 함께 제공하는 IP 지오로케이션 API. 무료 티어가 후하고 직접 유입 중심 브랜드다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ipdata.co/pricing.html",
+      "note": [
+        "IP geolocation API bundling anonymity detection, threat blocklists and reputation scores; generous free tier, direct-traffic-heavy brand.",
+        "익명화 탐지, 위협 차단 목록, 평판 점수를 함께 제공하는 IP 지오로케이션 API. 무료 티어가 후하고 직접 유입 중심 브랜드다."
+      ]
+    },
+    {
+      "name": "IPQualityScore",
+      "price": "From $139.99/mo ($1,199.88/yr)",
+      "free": [
+        "Fraud/abuse scoring vendor with heavy IP proxy & VPN detection and an on-premise database; sits on the privacy-detection side of IPinfo's Max tier.",
+        "프록시·VPN 탐지와 온프레미스 데이터베이스를 앞세운 사기·남용 점수 기업. IPinfo Max가 겨누는 프라이버시 탐지 영역에 위치한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.ipqualityscore.com/plans",
+      "note": [
+        "Fraud/abuse scoring vendor with heavy IP proxy & VPN detection and an on-premise database; sits on the privacy-detection side of IPinfo's Max tier.",
+        "프록시·VPN 탐지와 온프레미스 데이터베이스를 앞세운 사기·남용 점수 기업. IPinfo Max가 겨누는 프라이버시 탐지 영역에 위치한다."
+      ]
+    },
+    {
+      "name": "Spur",
+      "price": "—",
+      "free": [
+        "Specialist in residential proxy and anonymisation-infrastructure detection; closest rival to IPinfo's residential-proxy data.",
+        "레지덴셜 프록시와 익명화 인프라 탐지 전문 기업으로, IPinfo의 레지덴셜 프록시 데이터와 가장 직접적으로 겹친다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://spur.us/",
+      "note": [
+        "Specialist in residential proxy and anonymisation-infrastructure detection; closest rival to IPinfo's residential-proxy data.",
+        "레지덴셜 프록시와 익명화 인프라 탐지 전문 기업으로, IPinfo의 레지덴셜 프록시 데이터와 가장 직접적으로 겹친다."
+      ]
+    },
+    {
+      "name": "proxycheck.io",
+      "price": "From $4.99/mo (10K daily queries) to $299.99/mo (7.68M daily queries); Enterprise tiers higher",
+      "free": [
+        "Low-cost proxy/VPN detection API with daily-query plans, targeting the same security developer buyer at a lower price point.",
+        "일일 조회량 기준의 저가 프록시·VPN 탐지 API로, 같은 보안 개발자 고객을 더 낮은 가격에 노린다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://proxycheck.io/pricing/",
+      "note": [
+        "Low-cost proxy/VPN detection API with daily-query plans, targeting the same security developer buyer at a lower price point.",
+        "일일 조회량 기준의 저가 프록시·VPN 탐지 API로, 같은 보안 개발자 고객을 더 낮은 가격에 노린다."
+      ]
+    },
+    {
+      "name": "Ipregistry",
+      "price": "From $29/mo ($24/mo billed yearly, $290/yr); tiers to $399/mo",
+      "free": [
+        "Modern IP intelligence API with geolocation and threat data, tiered by credits and API keys.",
+        "지오로케이션과 위협 데이터를 크레딧·API 키 단위로 판매하는 비교적 신생 IP 인텔리전스 API."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://ipregistry.co/pricing",
+      "note": [
+        "Modern IP intelligence API with geolocation and threat data, tiered by credits and API keys.",
+        "지오로케이션과 위협 데이터를 크레딧·API 키 단위로 판매하는 비교적 신생 IP 인텔리전스 API."
+      ]
+    },
+    {
+      "name": "BigDataCloud",
+      "price": "IP Geolocation Complete from $79/mo; higher volume tiers $249–$1,999/mo",
+      "free": [
+        "IP geolocation APIs and downloadable databases alongside network/BGP and phone/email data.",
+        "IP 지오로케이션 API와 데이터베이스 외에 네트워크·BGP, 전화·이메일 데이터도 파는 데이터 API 기업."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.bigdatacloud.com/pricing",
+      "note": [
+        "IP geolocation APIs and downloadable databases alongside network/BGP and phone/email data.",
+        "IP 지오로케이션 API와 데이터베이스 외에 네트워크·BGP, 전화·이메일 데이터도 파는 데이터 API 기업."
+      ]
+    },
+    {
+      "name": "DB-IP",
+      "price": "—",
+      "free": [
+        "Free and commercial IP geolocation databases plus an API; competes mainly on price for self-hosted database buyers.",
+        "무료·상용 IP 지오로케이션 데이터베이스와 API를 제공하며, 주로 셀프호스팅 데이터베이스 구매자의 가격 경쟁을 한다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://db-ip.com/",
+      "note": [
+        "Free and commercial IP geolocation databases plus an API; competes mainly on price for self-hosted database buyers.",
+        "무료·상용 IP 지오로케이션 데이터베이스와 API를 제공하며, 주로 셀프호스팅 데이터베이스 구매자의 가격 경쟁을 한다."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "We have ipinfo at home or how to geolocate IPs in your CLI using latency",
+        "We have ipinfo at home or how to geolocate IPs in your CLI using latency"
+      ],
+      "url": "https://news.ycombinator.com/item?id=46834953",
+      "note": [
+        "A latency-based IP geolocation CLI pitched as \"ipinfo at home\"; with 228 points and 61 comments it is the most-discussed IP-geolocation thread in this pull.",
+        "지연시간으로 IP 위치를 추정하는 CLI 글. \"집에서 만든 ipinfo\" 콘셉트로 228점·댓글 61개를 받으며 이번 수집에서 가장 많이 언급된 IP 지오로케이션 스레드다."
+      ]
+    },
+    {
+      "title": [
+        "IPinfo started offering free unlimited country-level geolocation and ASN details",
+        "IPinfo started offering free unlimited country-level geolocation and ASN details"
+      ],
+      "url": "https://news.ycombinator.com/item?id=43927942",
+      "note": [
+        "Announcement that IPinfo now offers free unlimited country-level geolocation and ASN details (ipinfo.io/lite); 56 points, 18 comments.",
+        "IPinfo가 국가 단위 지오로케이션과 ASN 정보를 무제한 무료로 제공한다는 소식(ipinfo.io/lite). 56점·댓글 18개."
+      ]
+    },
+    {
+      "title": [
+        "Show HN: Free IP to Country and ASN Downloads from Ipinfo.io",
+        "Show HN: Free IP to Country and ASN Downloads from Ipinfo.io"
+      ],
+      "url": "https://news.ycombinator.com/item?id=34973682",
+      "note": [
+        "Show HN for IPinfo's free IP-to-country and ASN database downloads.",
+        "IPinfo의 무료 IP-국가·ASN 데이터베이스 다운로드를 소개하는 Show HN."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn",
+      "url": "https://www.linkedin.com/company/ipinfo/",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/ipinfo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://x.com/ipinfo",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "YouTube (@ipinfo-io)",
+      "url": "https://www.youtube.com/@ipinfo-io",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "Bluesky",
+      "url": "https://bsky.app/profile/ipinfo.bsky.social",
+      "kind": [
+        "Official profile",
+        "공식 프로필"
+      ]
+    },
+    {
+      "name": "G2",
+      "url": "https://www.g2.com/products/ipinfo-io/reviews",
+      "kind": [
+        "Review profile",
+        "리뷰 프로필"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Lead with the free Lite plan on the homepage",
+        "홈페이지에서 무료 Lite 플랜을 먼저 보여주기"
+      ],
+      "body": [
+        "The homepage leads with 'The Trusted Source For IP Address Data' and two generic buttons, Get Started For Free and Contact Sales, while the free plan that needs no credit card (IPinfo Lite: country-level geolocation and ASN, unlimited API requests) is only explained deeper on the pricing page. Vaneform estimates 67.2% of ipinfo.io visits arrive direct, so a first-time visitor gets little help choosing the free entry point.",
+        "홈페이지는 'The Trusted Source For IP Address Data' 문구와 'Get Started For Free', 'Contact Sales' 두 버튼을 앞세우고, 카드 없이 쓸 수 있는 무료 플랜(IPinfo Lite: 국가 단위 지오로케이션과 ASN, API 요청 무제한)은 가격 페이지 안에서야 설명됩니다. Vaneform 추정 방문의 67.2%가 직접 유입이라, 첫 방문자는 무료 입구를 고르기 어렵습니다."
+      ],
+      "hypothesis": [
+        "A hero that names the free plan and what it returns (country, ASN, no credit card) will raise free signups and first API calls without lowering sales inquiries.",
+        "무료 플랜과 돌려받는 데이터(국가, ASN, 카드 불필요)를 히어로에서 밝히면 세일즈 문의를 줄이지 않으면서 무료 가입과 첫 API 호출이 늘어납니다."
+      ],
+      "test": [
+        "50/50 homepage A/B for four weeks: current hero vs a hero with a Start free with Lite primary button and a three-line data preview. Read results after at least 500 signup starts per arm.",
+        "4주간 홈페이지 50대 50 A/B: 현재 히어로 대 'Start free with Lite' 주 버튼과 3줄 데이터 미리보기가 있는 히어로. 각 안에서 가입 시작이 500건 이상 모인 뒤 판정합니다."
+      ],
+      "kpi": [
+        "Free plan signup rate and first API request rate from homepage sessions",
+        "홈페이지 세션의 무료 플랜 가입률과 첫 API 요청률"
+      ],
+      "guardrail": [
+        "Contact Sales click rate must not drop more than 10% relative",
+        "Contact Sales 클릭률이 상대적으로 10% 넘게 떨어지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "lite-quota-ambiguity",
+          "pricing-default-annual"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "onboarding"
+        ],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "Make docs pages quotable for AI answer engines",
+        "AI 답변 엔진이 인용하기 쉬운 문서 페이지 만들기"
+      ],
+      "body": [
+        "Vaneform estimates generative AI sends 5.5% of ipinfo.io visits against 17.9% from search. The docs are already deep (Lite, Core, Plus, Max, Privacy, Residential Proxy, Places, Company, ASN, Ranges, Hosted Domains, WHOIS APIs), but each API page opens with navigation and parameter tables before a plain answer to what it returns and when to use it.",
+        "Vaneform은 ipinfo.io 방문의 5.5%가 생성형 AI에서, 17.9%가 검색에서 온다고 추정합니다. 문서는 이미 깊지만(Lite, Core, Plus, Max, Privacy, Residential Proxy, Places, Company, ASN, Ranges, Hosted Domains, WHOIS API), 각 API 페이지는 무엇을 돌려주고 언제 쓰는지에 대한 쉬운 답보다 내비게이션과 파라미터 표가 먼저 나옵니다."
+      ],
+      "hypothesis": [
+        "A short answer block with a definition, a sample response and one use case at the top of five API docs pages will raise AI-referred sessions and docs-to-signup.",
+        "API 문서 다섯 곳 상단에 정의·응답 예시·사용 사례 한 줄을 담은 짧은 답변 블록을 넣으면 AI 경유 세션과 문서→가입 전환이 늘어납니다."
+      ],
+      "test": [
+        "Six-week pre/post with two matched docs pages held back as a control; measure AI-referred sessions per page and docs-to-signup rate.",
+        "6주 전후 비교, 유사한 문서 두 곳은 대조군으로 남겨 둡니다. 페이지별 AI 경유 세션과 문서→가입률을 측정합니다."
+      ],
+      "kpi": [
+        "AI-referred sessions per docs page and docs-to-signup rate",
+        "문서 페이지별 AI 경유 세션과 문서→가입률"
+      ],
+      "guardrail": [
+        "Docs-related support tickets must not rise and page load stays within the current budget",
+        "문서 관련 지원 문의가 늘지 않고 페이지 로딩이 현재 예산을 넘지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "onboarding",
+          "value"
+        ],
+        "pages": [
+          2,
+          7
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Clarify the plan cards and annual saving line",
+        "요금제 카드와 연간 할인 표기 명확히 하기"
+      ],
+      "body": [
+        "On the pricing page each paid card mixes an annual figure with a second number: IPinfo Core shows $26/mo, then $310 billed annually Save 17% and a second $62/yr, and Max shows $212/mo beside $2,540 billed annually and $508/yr. A first-time buyer cannot tell whether $62 is a price, a saving or a yearly total, and the step from $0 to $26 is explained only in the long comparison table below.",
+        "가격 페이지의 유료 카드는 연간 금액과 또 다른 숫자를 섞어 보여줍니다. IPinfo Core는 $26/mo 옆에 $310 billed annually, Save 17%와 $62/yr을, Max는 $212/mo 옆에 $2,540 billed annually와 $508/yr을 표시합니다. 첫 구매자는 $62가 가격인지 할인액인지 연간 총액인지 알 수 없고, $0에서 $26으로 가는 단계도 아래 긴 비교표에서야 설명됩니다."
+      ],
+      "hypothesis": [
+        "Cards that show monthly price, annual total and one 'you save' line, plus a one-line note on what Core adds over Lite, will lift plan card clicks and signup starts.",
+        "월 가격, 연간 총액, '절약액' 한 줄과 Core가 Lite보다 무엇을 더하는지 한 줄 설명을 넣은 카드가 플랜 카드 클릭과 가입 시작을 늘립니다."
+      ],
+      "test": [
+        "Pricing page A/B for three weeks: current cards vs the clarified cards; minimum 2,000 pricing views per arm before reading.",
+        "3주간 가격 페이지 A/B: 현재 카드 대 정리한 카드. 각 안 가격 페이지 조회 2,000회 이상 모인 뒤 판정합니다."
+      ],
+      "kpi": [
+        "Plan card click rate and signup starts per pricing view",
+        "가격 페이지 조회당 플랜 카드 클릭률과 가입 시작 수"
+      ],
+      "guardrail": [
+        "Refund requests and pricing support tickets must not increase",
+        "환불 요청과 가격 관련 지원 문의가 늘면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [
+          "pricing-default-annual"
+        ],
+        "reviewTopics": [
+          "pricing"
+        ],
+        "pages": [
+          1
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Prompt the upgrade when a free key nears its limit",
+        "무료 키 한도에 가까워지면 업그레이드 안내"
+      ],
+      "body": [
+        "IPinfo Lite gives unlimited country-level API requests but only 50 web lookups a month, while Core starts at $26/mo with 500 web lookups and 150k API requests. Nothing on the public site tells an active free developer which limit they are near or what the next plan adds.",
+        "IPinfo Lite는 국가 단위 API 요청은 무제한이지만 웹 조회는 월 50회이고, Core는 $26/mo에 웹 조회 500회와 API 요청 15만 건입니다. 공개 사이트에는 무료로 활발히 쓰는 개발자가 어떤 한도에 가까워졌는지, 다음 플랜이 무엇을 더하는지 알려주는 장치가 없습니다."
+      ],
+      "hypothesis": [
+        "An in-product and email nudge at 80% of the web lookup or request quota with a one-click plan comparison will lift free-to-Core upgrades.",
+        "웹 조회·요청 한도의 80% 시점에 원클릭 플랜 비교가 붙은 인프로덕트·이메일 안내를 보내면 무료→Core 업그레이드가 늘어납니다."
+      ],
+      "test": [
+        "Randomize free accounts that cross 80% of quota over four weeks into in-app prompt, email prompt and no prompt; compare upgrade rate within 14 days.",
+        "한도의 80%를 넘은 무료 계정을 4주간 앱 내 안내·이메일 안내·무안내 세 집단으로 무작위 배정해 14일 내 업그레이드율을 비교합니다."
+      ],
+      "kpi": [
+        "Free-to-Core upgrade rate within 14 days of the prompt",
+        "안내 후 14일 내 무료→Core 업그레이드율"
+      ],
+      "guardrail": [
+        "First paid month churn and support contacts stay flat",
+        "첫 유료 달 이탈률과 지원 문의가 유지돼야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "lite-quota-ambiguity"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "onboarding"
+        ],
+        "pages": [
+          1,
+          3
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Add use-case pages for VPN and proxy detection",
+        "VPN·프록시 탐지 사용 사례 페이지 추가"
+      ],
+      "body": [
+        "Google autocomplete shows steady demand for 'vpn detection api', 'vpn detection api free', 'residential proxy detection api' and 'asn lookup api', and Vaneform's sample shows ipinfo.io ranking on brand queries plus 'my ip address' at about 4% visits per search. The Privacy Detection and Residential Proxy pages describe data fields but not the fraud-check job a buyer searches for.",
+        "구글 자동완성에는 'vpn detection api', 'vpn detection api free', 'residential proxy detection api', 'asn lookup api' 수요가 꾸준하고, Vaneform 표본에서 ipinfo.io는 브랜드 검색과 'my ip address'(검색 대비 방문 약 4%)에 주로 걸립니다. Privacy Detection·Residential Proxy 페이지는 데이터 필드만 설명하고 구매자가 검색하는 부정거래 검사 업무는 다루지 않습니다."
+      ],
+      "hypothesis": [
+        "One page per use case (VPN and proxy detection for fraud checks, ASN lookup for network teams) with the fields and a sample response will earn qualified search visits that convert to API keys.",
+        "사례별 페이지(VPN·프록시 탐지로 부정거래 검사, 네트워크 팀용 ASN 조회)에 필드와 응답 예시를 넣으면 API 키로 이어지는 유효 검색 방문이 늘어납니다."
+      ],
+      "test": [
+        "Publish two use-case pages and compare them with two matched product pages over eight weeks using Search Console queries and signup rate per landing page.",
+        "사용 사례 페이지 두 곳을 게시하고 유사한 제품 페이지 두 곳과 8주간 검색콘솔 쿼리, 랜딩페이지별 가입률을 비교합니다."
+      ],
+      "kpi": [
+        "Qualified search sessions and signup rate on use-case pages",
+        "사용 사례 페이지의 유효 검색 세션과 가입률"
+      ],
+      "guardrail": [
+        "Positions of the existing product pages must not fall",
+        "기존 제품 페이지의 순위가 떨어지면 안 됩니다."
+      ],
+      "evidence": {
+        "audit": [],
+        "reviewTopics": [
+          "value",
+          "trust"
+        ],
+        "pages": [
+          2,
+          5
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Make the database download path visible",
+        "데이터베이스 다운로드 경로 잘 보이게 하기"
+      ],
+      "body": [
+        "The products page promises buyers they can Choose between APIs or database downloads, and every plan card lists database access, yet the FAQ says database downloads are not included in self-serve plans and the only pointer is one callout under the cards: starting at $1,000/month. A team that wants flat files to look up IPs offline gets two contradictory answers on the same site.",
+        "제품 페이지는 API와 데이터베이스 다운로드 중 고르라고 안내하고 각 요금 카드도 데이터베이스 접근을 나열하지만, FAQ에는 데이터베이스 다운로드가 셀프서브 플랜에 포함되지 않는다고 적혀 있고 안내는 카드 아래 월 $1,000부터라는 한 줄뿐입니다. IP를 오프라인으로 조회하려는 팀은 같은 사이트에서 서로 다른 두 답을 받습니다."
+      ],
+      "hypothesis": [
+        "One clear database path with the real entry price and a sample download, separate from the plan cards, will raise qualified database inquiries without hurting self-serve signups.",
+        "실제 시작 가격과 샘플 다운로드를 담은 데이터베이스 경로를 요금 카드와 분리해 명확히 보여주면 셀프서브 가입을 해치지 않으면서 데이터베이스 문의가 늘어납니다."
+      ],
+      "test": [
+        "Compare the current layout with the database strip over six weeks, alternating by week, on database inquiry submissions per pricing view.",
+        "현재 배치와 데이터베이스 띠 배치를 6주간 주 단위로 번갈아 보여주며 가격 페이지 조회당 데이터베이스 문의 수를 비교합니다."
+      ],
+      "kpi": [
+        "Database download inquiries and download page visits per pricing view",
+        "가격 페이지 조회당 데이터베이스 문의 수와 다운로드 페이지 방문"
+      ],
+      "guardrail": [
+        "Plan card clicks and free signups stay flat or better",
+        "플랜 카드 클릭과 무료 가입이 유지되거나 늘어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "database-price-message"
+        ],
+        "reviewTopics": [
+          "pricing",
+          "value"
+        ],
+        "pages": [
+          1,
+          2
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "Brand",
+        "브랜드"
+      ],
+      "color": "#50627e",
+      "match": "ipinfo|ip info|ip\\.io|my ip"
+    },
+    {
+      "id": "geolocation",
+      "name": [
+        "Geolocation",
+        "지오로케이션"
+      ],
+      "color": "#3175e8",
+      "match": "geolocation|geo locat|ip location|ip address location|city level|ip to city|coordinates|postal"
+    },
+    {
+      "id": "privacy-proxy",
+      "name": [
+        "Privacy and proxy detection",
+        "프라이버시·프록시 탐지"
+      ],
+      "color": "#7c3aed",
+      "match": "vpn|proxy|tor\\b|privacy|residential|anonymiz|relay"
+    },
+    {
+      "id": "network-intel",
+      "name": [
+        "ASN and network intelligence",
+        "ASN·네트워크 인텔리전스"
+      ],
+      "color": "#b45309",
+      "match": "asn|company|carrier|mobile|whois|hosted domains|ip ranges|abuse contact|network"
+    },
+    {
+      "id": "data-download",
+      "name": [
+        "Databases and downloads",
+        "데이터베이스·다운로드"
+      ],
+      "color": "#475569",
+      "match": "database|download|csv|mmdb|flat file|dataset|bulk|batch"
+    },
+    {
+      "id": "developer-api",
+      "name": [
+        "API and developer docs",
+        "API·개발자 문서"
+      ],
+      "color": "#0e7490",
+      "match": "api|docs|sdk|python|javascript|node|curl|cli|github|integration"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other queries",
+        "기타 검색"
+      ],
+      "color": "#94a3b8",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "geolocation",
+    "privacy-proxy",
+    "network-intel",
+    "data-download",
+    "developer-api",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

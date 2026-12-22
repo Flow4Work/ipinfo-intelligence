@@ -1,0 +1,139 @@
+{
+  "period": "2026-11",
+  "provider": "Vaneform",
+  "kind": "external estimate",
+  "rows": [
+    {
+      "name": "IPinfo",
+      "domain": "ipinfo.io",
+      "visits": 2060000,
+      "mom": 3.24,
+      "search": 17.9,
+      "direct": 67.2,
+      "source": "https://vaneform.com/e/ipinfo-io",
+      "period": "2026-11",
+      "group": "base",
+      "note": ""
+    },
+    {
+      "name": "MaxMind",
+      "domain": "maxmind.com",
+      "visits": 414260,
+      "mom": -5.32,
+      "search": 30.2,
+      "direct": 55.8,
+      "source": "https://vaneform.com/e/maxmind-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "The incumbent GeoIP2/GeoLite2 database and web-service vendor plus minFraud; IPinfo's own compare page is built around switching from it."
+    },
+    {
+      "name": "IP2Location",
+      "domain": "ip2location.com",
+      "visits": 739500,
+      "mom": 3.3,
+      "search": 36.7,
+      "direct": 53.6,
+      "source": "https://vaneform.com/e/ip2location-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Large catalogue of IP2Location/IP2Proxy databases (38 databases per IPinfo's comparison) plus web service; IPinfo runs a dedicated comparison page."
+    },
+    {
+      "name": "IPGeolocation.io",
+      "domain": "ipgeolocation.io",
+      "visits": 193950,
+      "mom": -24.16,
+      "search": 68.3,
+      "direct": 26,
+      "source": "https://vaneform.com/e/ipgeolocation-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Developer-focused IP geolocation API with a free tier and credit-based self-serve plans; search-heavy acquisition."
+    },
+    {
+      "name": "ipdata",
+      "domain": "ipdata.co",
+      "visits": 75780,
+      "mom": 7.55,
+      "search": 9.4,
+      "direct": 80.6,
+      "source": "https://vaneform.com/e/ipdata-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "IP geolocation API bundling anonymity detection, threat blocklists and reputation scores; generous free tier, direct-traffic-heavy brand."
+    },
+    {
+      "name": "IPQualityScore",
+      "domain": "ipqualityscore.com",
+      "visits": 789170,
+      "mom": -17.23,
+      "search": 47.7,
+      "direct": 40.6,
+      "source": "https://vaneform.com/e/ipqualityscore-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Fraud/abuse scoring vendor with heavy IP proxy & VPN detection and an on-premise database; sits on the privacy-detection side of IPinfo's Max tier."
+    },
+    {
+      "name": "Spur",
+      "domain": "spur.us",
+      "visits": 74040,
+      "mom": -30.03,
+      "search": 13.2,
+      "direct": 68.2,
+      "source": "https://vaneform.com/e/spur-us",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Specialist in residential proxy and anonymisation-infrastructure detection; closest rival to IPinfo's residential-proxy data."
+    },
+    {
+      "name": "proxycheck.io",
+      "domain": "proxycheck.io",
+      "visits": 15830,
+      "mom": -47.36,
+      "search": 10,
+      "direct": 74.9,
+      "source": "https://vaneform.com/e/proxycheck-io",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Low-cost proxy/VPN detection API with daily-query plans, targeting the same security developer buyer at a lower price point."
+    },
+    {
+      "name": "Ipregistry",
+      "domain": "ipregistry.co",
+      "visits": 36810,
+      "mom": -25.82,
+      "search": 38,
+      "direct": 47.1,
+      "source": "https://vaneform.com/e/ipregistry-co",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Modern IP intelligence API with geolocation and threat data, tiered by credits and API keys."
+    },
+    {
+      "name": "BigDataCloud",
+      "domain": "bigdatacloud.com",
+      "visits": 80610,
+      "mom": 7.92,
+      "search": 48.8,
+      "direct": 37.1,
+      "source": "https://vaneform.com/e/bigdatacloud-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "IP geolocation APIs and downloadable databases alongside network/BGP and phone/email data."
+    },
+    {
+      "name": "DB-IP",
+      "domain": "db-ip.com",
+      "visits": 129360,
+      "mom": -34.69,
+      "search": 18.2,
+      "direct": 66,
+      "source": "https://vaneform.com/e/db-ip-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Free and commercial IP geolocation databases plus an API; competes mainly on price for self-hosted database buyers."
+    }
+  ]
+}

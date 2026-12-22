@@ -1,0 +1,381 @@
+{
+  "checkedAt": "2026-12-22",
+  "ratings": [
+    {
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "G2",
+      "rating": 4.7,
+      "reviewCount": 163,
+      "url": "https://www.g2.com/products/ip-info-ipinfo/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0%",
+        "2": "0%",
+        "3": "0%",
+        "4": "17%",
+        "5": "81%"
+      }
+    },
+    {
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Capterra",
+      "rating": 4.8,
+      "reviewCount": 42,
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0%",
+        "2": "0%",
+        "3": "2%",
+        "4": "24%",
+        "5": "74%"
+      }
+    },
+    {
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Trustpilot",
+      "rating": 3.7,
+      "reviewCount": 12,
+      "url": "https://www.trustpilot.com/review/ipinfo.io",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "25%",
+        "2": "0%",
+        "3": "0%",
+        "4": "0%",
+        "5": "75%"
+      }
+    },
+    {
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Software Advice",
+      "rating": 4.8,
+      "reviewCount": 42,
+      "url": "https://www.softwareadvice.com/customer-data-platform/ipinfo-profile/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "0%",
+        "2": "0%",
+        "3": "2%",
+        "4": "17%",
+        "5": "81%"
+      }
+    },
+    {
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Spotsaas",
+      "rating": 3.8,
+      "reviewCount": 10,
+      "url": "https://www.spotsaas.com/product/ipinfo-io/reviews",
+      "collectedAt": "2026-12-22",
+      "distribution": {
+        "1": "30%",
+        "2": "0%",
+        "3": "0%",
+        "4": "0%",
+        "5": "70%"
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "id": "tp-675ff009",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/675ff00949e185d268fc77c9",
+      "rating": 5,
+      "titleI18n": [
+        "IPINFO is the best option",
+        "IPINFO가 최고의 선택"
+      ],
+      "summary": [
+        "A hobbyist coder says IPinfo is the best option if you know what you need it for, because it returns a quick JSON response.",
+        "취미로 코딩하는 사용자는 용도만 알면 빠른 JSON 응답을 돌려주는 IPINFO가 최고의 선택이라고 말한다."
+      ]
+    },
+    {
+      "id": "tp-65e6ec57",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/65e6ec57d86fde7aa8c45898",
+      "rating": 5,
+      "titleI18n": [
+        "Great networking snapshot free features.",
+        "무료 기능으로 네트워킹 현황을 한눈에"
+      ],
+      "summary": [
+        "Recommends the free service as a useful networking snapshot and pushes back on the one-star reviews it considers misinformed.",
+        "무료 서비스가 네트워킹 현황을 한눈에 보여준다며 추천하고, 오해에서 나온 1점 리뷰들을 반박한다."
+      ]
+    },
+    {
+      "id": "tp-65dc80fc",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/65dc80fc17ce385d21258286",
+      "rating": 5,
+      "titleI18n": [
+        "My go-to site",
+        "늘 찾게 되는 사이트"
+      ],
+      "summary": [
+        "Leaves five stars to counter the silly one-star reviews, calling it a great, accurate and easy-to-use service.",
+        "터무니없는 1점 리뷰에 맞서 5점을 남기며 훌륭하고 정확하고 쓰기 쉬운 서비스라고 평가한다."
+      ]
+    },
+    {
+      "id": "tp-6553c1e0",
+      "topic": "other",
+      "url": "https://www.trustpilot.com/reviews/6553c1e0ecde59f346717643",
+      "rating": 1,
+      "titleI18n": [
+        "RUN FAR AWAY!",
+        "당장 도망쳐라!"
+      ],
+      "summary": [
+        "A confused reviewer blames \"ip info\" for an APN change and data/identity loss, a complaint unrelated to the IP data service.",
+        "혼란스러운 리뷰어가 APN 변경과 데이터·신원 피해를 \"ip info\" 탓으로 돌리지만 IP 데이터 서비스와 무관한 내용이다."
+      ]
+    },
+    {
+      "id": "tp-64ef6e24",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/64ef6e246e4a1d9edab5f145",
+      "rating": 1,
+      "titleI18n": [
+        "My ip address blocked",
+        "내 IP 주소가 차단됨"
+      ],
+      "summary": [
+        "Reviewer complains their IP address was blocked; IPinfo replied that it does not block or operate IP addresses and only provides contextual IP data.",
+        "IP가 차단됐다고 항의하는 리뷰에 IPinfo가 자신들은 IP를 차단하거나 운영하지 않고 IP 데이터만 제공한다고 답했다."
+      ]
+    },
+    {
+      "id": "tp-640aef5d",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/640aef5d5a8b24212d29a32c",
+      "rating": 5,
+      "titleI18n": [
+        "Free, useful service",
+        "무료로 유용한 서비스"
+      ],
+      "summary": [
+        "Praises the useful free tier, the simple start and the responsive, helpful support.",
+        "유용한 무료 플랜과 간단한 시작, 응답 빠르고 친절한 지원을 칭찬한다."
+      ]
+    },
+    {
+      "id": "tp-620eefd2",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/620eefd2441cb9c2473c98b3",
+      "rating": 5,
+      "titleI18n": [
+        "IPInfo Recommendation",
+        "IPInfo 추천"
+      ],
+      "summary": [
+        "Finds fraud detection data, GeoIP and provider information conveniently available all in one place.",
+        "사기 탐지 데이터, GeoIP, 통신사 정보를 한곳에서 편하게 볼 수 있다고 평가한다."
+      ]
+    },
+    {
+      "id": "tp-6176a124",
+      "topic": "value",
+      "url": "https://www.trustpilot.com/reviews/6176a124234f1b1fe5641034",
+      "rating": 5,
+      "titleI18n": [
+        "Quality products/services",
+        "양질의 제품/서비스"
+      ],
+      "summary": [
+        "Says IPinfo offers a wide range of quality products and services that help improve your own company.",
+        "자사 서비스를 개선하는 데 도움이 되는 다양한 고품질 제품과 서비스를 제공한다고 평가한다."
+      ]
+    },
+    {
+      "id": "tp-6130ef6e",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/reviews/6130ef6e9c391649d85074d7",
+      "rating": 5,
+      "titleI18n": [
+        "Awesome service, very helpful and understanding support",
+        "훌륭한 서비스, 매우 친절하고 이해심 많은 지원"
+      ],
+      "summary": [
+        "A startup that needed VPN/privacy checks says IPinfo understood its budget problem and granted 10k privacy API requests per month.",
+        "VPN·프라이버시 조회가 필요했던 스타트업이 IPinfo가 예산 사정을 이해하고 월 1만 건의 프라이버시 API 요청을 지원했다고 말한다."
+      ]
+    },
+    {
+      "id": "tp-60db15e0",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/60db15e0f9f487073c6e1ef0",
+      "rating": 5,
+      "titleI18n": [
+        "Clean, Accurate, and Easy Domain Data",
+        "깔끔하고 정확하며 쉬운 도메인 데이터"
+      ],
+      "summary": [
+        "Calls the Host.io domain data easy to use and less noisy, with a higher share of real businesses than other sources reviewed.",
+        "Host.io 도메인 데이터가 쓰기 쉽고 잡음이 적으며 검토한 다른 소스보다 실제 기업 비중이 높다고 평가한다."
+      ]
+    },
+    {
+      "id": "tp-65df313b",
+      "topic": "pricing",
+      "url": "https://www.trustpilot.com/reviews/65df313bd5ccd4920655aa05",
+      "rating": 1,
+      "titleI18n": [
+        "Expensive and not reliable",
+        "비싸고 믿을 수 없음"
+      ],
+      "summary": [
+        "A one-star rating titled \"Expensive and not reliable\"; the page showed no written review body.",
+        "\"비싸고 믿을 수 없다\"는 제목의 1점 평가로, 페이지에 리뷰 본문은 표시되지 않았다."
+      ]
+    },
+    {
+      "id": "capterra-markiian",
+      "topic": "reliability",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Accurate IP Location Detection You Can Trust",
+        "믿을 수 있는 정확한 IP 위치 탐지"
+      ],
+      "summary": [
+        "A SOC analyst values the accuracy of IP location data for security work on anomalous authentications, noting occasional false VPN positives.",
+        "SOC 분석가는 비정상 인증 관련 보안 업무에서 IP 위치 정확도를 높이 평가하되 VPN 오탐이 이따금 있다고 언급한다."
+      ]
+    },
+    {
+      "id": "capterra-kevin",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Accurate, Easy API Testing with a Handy Dashboard",
+        "정확하고 쉬운 API 테스트, 편리한 대시보드"
+      ],
+      "summary": [
+        "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
+        "1년 미만 사용한 개발자가 정확한 데이터, 쉬운 API 테스트, 편리한 대시보드를 장점으로 꼽는다."
+      ]
+    },
+    {
+      "id": "capterra-jesse",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Everything I could want in an IP data provider!",
+        "IP 데이터 제공자에게 바랄 게 다 있는 서비스"
+      ],
+      "summary": [
+        "A founder of 3-5 years loves the company data endpoints as powerful and data-rich, and finds the API simple with nothing to dislike.",
+        "3~5년 사용한 창업자는 기업 데이터 엔드포인트가 강력하고 데이터가 풍부하며 API가 단순해 단점이 없다고 평가한다."
+      ]
+    },
+    {
+      "id": "capterra-brock",
+      "topic": "reliability",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Quick and Easy. Reliable",
+        "빠르고 쉽고 믿을 수 있음"
+      ],
+      "summary": [
+        "A food-production CEO says the service is super reliable and always up, with nothing to dislike.",
+        "식품 생산업 CEO가 매우 안정적이고 늘 작동하며 불만이 없다고 평가한다."
+      ]
+    },
+    {
+      "id": "capterra-benjamin",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "THE ROCK",
+        "반석 같은 서비스"
+      ],
+      "summary": [
+        "A retailer says it is very solid and consistently reliable, but is weighing the price against other more accessible apps; misses a Chrome extension.",
+        "소매업 사장은 일관되게 믿을 만하지만 더 접근성 좋은 다른 앱들과 가격을 저울질 중이며 Chrome 확장이 없다고 아쉬워한다."
+      ]
+    },
+    {
+      "id": "capterra-mike",
+      "topic": "reliability",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Clean, Accurate and Easy Domain Data",
+        "깔끔하고 정확하며 쉬운 도메인 데이터"
+      ],
+      "summary": [
+        "A VC/PE CTO uses Host.io domain data to populate a private company database and finds it cleaner, with more real businesses than other sources.",
+        "벤처캐피털 CTO가 비상장 기업 DB 구축에 Host.io 도메인 데이터를 쓰며 다른 소스보다 잡음이 적고 실제 기업이 많다고 평가한다."
+      ]
+    },
+    {
+      "id": "capterra-mariappan",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Good software to track IP",
+        "IP 추적에 좋은 소프트웨어"
+      ],
+      "summary": [
+        "Likes the IP tracking and country-based features but says the API is hard to integrate and sometimes does not work properly on .NET websites.",
+        "IP 추적과 국가 기반 기능은 좋아하지만 API 통합이 어렵고 .NET 웹사이트에서 종종 제대로 작동하지 않는다고 말한다."
+      ]
+    },
+    {
+      "id": "capterra-tom",
+      "topic": "support",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Great team - great support really go out of their way to help",
+        "훌륭한 팀, 지원이 정말 적극적으로 도와줌"
+      ],
+      "summary": [
+        "Says redirects were vital and real-time data gave valuable insight, but warns you definitely need technical help for deployment.",
+        "리다이렉트가 핵심이었고 실시간 데이터가 큰 인사이트를 줬지만, 배포에는 기술 지원이 꼭 필요하다고 경고한다."
+      ]
+    },
+    {
+      "id": "g2-ipinfo-11735767",
+      "topic": "value",
+      "url": "https://www.g2.com/products/ip-info-ipinfo/reviews/ipinfo-review-11735767",
+      "rating": 5,
+      "titleI18n": [
+        "Pinfo delivers reliable, accurate IP geolocation data with a fast, developer-friendly API",
+        "믿을 수 있고 정확한 IP 지오로케이션 데이터와 빠르고 개발자 친화적인 API"
+      ],
+      "summary": [
+        "A software developer at a small business cites weekly updates of new visits by geolocation as improving user-traffic tracking; an incentivized seller-invite review.",
+        "소규모 사업장 개발자가 지오로케이션 기반 신규 방문 주간 업데이트로 사용자 트래픽 추적이 좋아졌다고 평가한 판매자 초대 인센티브 리뷰다."
+      ]
+    },
+    {
+      "id": "g2-ipinfo-benny-m",
+      "topic": "reliability",
+      "url": "https://www.g2.com/products/ip-info-ipinfo/reviews?page=8",
+      "rating": 4,
+      "titleI18n": [
+        "Make my task easy as Network Administrator",
+        "네트워크 관리자 업무를 수월하게"
+      ],
+      "summary": [
+        "An enterprise network engineer uses IPinfo to identify foreign IPs on the corporate network and decide which sites and countries clients can reach; found nothing unusable even on the free account.",
+        "대기업 네트워크 엔지니어가 사내망의 해외 IP를 식별하고 접근 가능한 사이트·국가를 판단하는 데 쓰며, 무료 계정에서도 못 쓸 기능이 없다고 평가한다."
+      ]
+    }
+  ]
+}
