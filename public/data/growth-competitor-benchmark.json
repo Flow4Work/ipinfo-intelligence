@@ -16,30 +16,6 @@
       "note": ""
     },
     {
-      "name": "IPLocation.net",
-      "domain": "iplocation.net",
-      "visits": 1074889,
-      "mom": -9.93,
-      "search": 51.1,
-      "direct": 43.5,
-      "source": "https://vaneform.com/e/iplocation-net",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "IP lookup site plus a v2 IP geolocation API (location, proxy check, proxy list, free API key tier); its traffic is search-led and it resells IP2Location-backed data."
-    },
-    {
-      "name": "AbuseIPDB",
-      "domain": "abuseipdb.com",
-      "visits": 1021898,
-      "mom": -1.15,
-      "search": 20.8,
-      "direct": 67.5,
-      "source": "https://vaneform.com/e/abuseipdb-com",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "Crowdsourced IP abuse-report database and REST API that returns an abuse confidence score per IP; overlaps IPinfo privacy and threat data."
-    },
-    {
       "name": "IPQualityScore",
       "domain": "ipqualityscore.com",
       "visits": 789170,
@@ -64,18 +40,6 @@
       "note": "Large catalogue of IP2Location/IP2Proxy databases (38 databases per IPinfo's comparison) plus web service; IPinfo runs a dedicated comparison page."
     },
     {
-      "name": "Scamalytics",
-      "domain": "scamalytics.com",
-      "visits": 701809,
-      "mom": 0.67,
-      "search": 20.4,
-      "direct": 68.1,
-      "source": "https://vaneform.com/e/scamalytics-com",
-      "period": "2026-11",
-      "group": "competitor",
-      "note": "IP fraud-risk scoring and proxy/VPN detection with an API, bulk lookup and on-premise option; head-to-head with IPQualityScore and IPinfo privacy detection."
-    },
-    {
       "name": "MaxMind",
       "domain": "maxmind.com",
       "visits": 414260,
@@ -86,6 +50,18 @@
       "period": "2026-11",
       "group": "competitor",
       "note": "The incumbent GeoIP2/GeoLite2 database and web-service vendor plus minFraud; IPinfo's own compare page is built around switching from it."
+    },
+    {
+      "name": "IP-API.com",
+      "domain": "ip-api.com",
+      "visits": 222732,
+      "mom": -5.97,
+      "search": 15.9,
+      "direct": 76.1,
+      "source": "https://vaneform.com/e/ip-api-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Pure IP geolocation API (JSON, XML, CSV; free for non-commercial use, Pro from EUR 13.3/month) that claims 10B+ requests a day; the closest like-for-like rival to IPinfo lookup."
     },
     {
       "name": "IPGeolocation.io",
@@ -110,6 +86,30 @@
       "period": "2026-11",
       "group": "competitor",
       "note": "Free and commercial IP geolocation databases plus an API; competes mainly on price for self-hosted database buyers."
+    },
+    {
+      "name": "APILayer",
+      "domain": "apilayer.com",
+      "visits": 106325,
+      "mom": -4.76,
+      "search": 11.7,
+      "direct": 26.3,
+      "source": "https://vaneform.com/e/apilayer-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "Vendor behind the ipstack and ipapi IP geolocation APIs (its lead product is Geolocation/IPstack); sells IP location on a shared API key and credit pricing."
+    },
+    {
+      "name": "IP2Proxy",
+      "domain": "ip2proxy.com",
+      "visits": 105052,
+      "mom": -35.58,
+      "search": 39,
+      "direct": 51.5,
+      "source": "https://vaneform.com/e/ip2proxy-com",
+      "period": "2026-11",
+      "group": "competitor",
+      "note": "IP2Location proxy/VPN detection line: IP2Proxy databases and web service that flag anonymous IPs, competing with IPinfo privacy detection."
     },
     {
       "name": "BigDataCloud",
