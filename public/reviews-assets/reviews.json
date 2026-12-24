@@ -1,281 +1,6 @@
 {
   "reviews": [
     {
-      "id": "tp-675ff009",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2024-12-10",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "IPINFO is the best option",
-      "titleI18n": [
-        "IPINFO is the best option",
-        "IPINFO가 최고의 선택"
-      ],
-      "summary": [
-        "A hobbyist coder says IPinfo is the best option if you know what you need it for, because it returns a quick JSON response.",
-        "취미로 코딩하는 사용자는 용도만 알면 빠른 JSON 응답을 돌려주는 IPINFO가 최고의 선택이라고 말한다."
-      ],
-      "text": "A hobbyist coder says IPinfo is the best option if you know what you need it for, because it returns a quick JSON response.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/675ff00949e185d268fc77c9",
-      "listingUrl": "https://www.trustpilot.com/reviews/675ff00949e185d268fc77c9",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-65e6ec57",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2024-03-05",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great networking snapshot free features.",
-      "titleI18n": [
-        "Great networking snapshot free features.",
-        "무료 기능으로 네트워킹 현황을 한눈에"
-      ],
-      "summary": [
-        "Recommends the free service as a useful networking snapshot and pushes back on the one-star reviews it considers misinformed.",
-        "무료 서비스가 네트워킹 현황을 한눈에 보여준다며 추천하고, 오해에서 나온 1점 리뷰들을 반박한다."
-      ],
-      "text": "Recommends the free service as a useful networking snapshot and pushes back on the one-star reviews it considers misinformed.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/65e6ec57d86fde7aa8c45898",
-      "listingUrl": "https://www.trustpilot.com/reviews/65e6ec57d86fde7aa8c45898",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-65dc80fc",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2024-02-26",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "My go-to site",
-      "titleI18n": [
-        "My go-to site",
-        "늘 찾게 되는 사이트"
-      ],
-      "summary": [
-        "Leaves five stars to counter the silly one-star reviews, calling it a great, accurate and easy-to-use service.",
-        "터무니없는 1점 리뷰에 맞서 5점을 남기며 훌륭하고 정확하고 쓰기 쉬운 서비스라고 평가한다."
-      ],
-      "text": "Leaves five stars to counter the silly one-star reviews, calling it a great, accurate and easy-to-use service.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/65dc80fc17ce385d21258286",
-      "listingUrl": "https://www.trustpilot.com/reviews/65dc80fc17ce385d21258286",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6553c1e0",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2023-11-14",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "RUN FAR AWAY!",
-      "titleI18n": [
-        "RUN FAR AWAY!",
-        "당장 도망쳐라!"
-      ],
-      "summary": [
-        "A confused reviewer blames \"ip info\" for an APN change and data/identity loss, a complaint unrelated to the IP data service.",
-        "혼란스러운 리뷰어가 APN 변경과 데이터·신원 피해를 \"ip info\" 탓으로 돌리지만 IP 데이터 서비스와 무관한 내용이다."
-      ],
-      "text": "A confused reviewer blames \"ip info\" for an APN change and data/identity loss, a complaint unrelated to the IP data service.",
-      "topic": "other",
-      "url": "https://www.trustpilot.com/reviews/6553c1e0ecde59f346717643",
-      "listingUrl": "https://www.trustpilot.com/reviews/6553c1e0ecde59f346717643",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-64ef6e24",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2023-08-30",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "My ip address blocked",
-      "titleI18n": [
-        "My ip address blocked",
-        "내 IP 주소가 차단됨"
-      ],
-      "summary": [
-        "Reviewer complains their IP address was blocked; IPinfo replied that it does not block or operate IP addresses and only provides contextual IP data.",
-        "IP가 차단됐다고 항의하는 리뷰에 IPinfo가 자신들은 IP를 차단하거나 운영하지 않고 IP 데이터만 제공한다고 답했다."
-      ],
-      "text": "Reviewer complains their IP address was blocked; IPinfo replied that it does not block or operate IP addresses and only provides contextual IP data.",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/64ef6e246e4a1d9edab5f145",
-      "listingUrl": "https://www.trustpilot.com/reviews/64ef6e246e4a1d9edab5f145",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-640aef5d",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2023-03-10",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Free, useful service",
-      "titleI18n": [
-        "Free, useful service",
-        "무료로 유용한 서비스"
-      ],
-      "summary": [
-        "Praises the useful free tier, the simple start and the responsive, helpful support.",
-        "유용한 무료 플랜과 간단한 시작, 응답 빠르고 친절한 지원을 칭찬한다."
-      ],
-      "text": "Praises the useful free tier, the simple start and the responsive, helpful support.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/640aef5d5a8b24212d29a32c",
-      "listingUrl": "https://www.trustpilot.com/reviews/640aef5d5a8b24212d29a32c",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-620eefd2",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2022-02-18",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "IPInfo Recommendation",
-      "titleI18n": [
-        "IPInfo Recommendation",
-        "IPInfo 추천"
-      ],
-      "summary": [
-        "Finds fraud detection data, GeoIP and provider information conveniently available all in one place.",
-        "사기 탐지 데이터, GeoIP, 통신사 정보를 한곳에서 편하게 볼 수 있다고 평가한다."
-      ],
-      "text": "Finds fraud detection data, GeoIP and provider information conveniently available all in one place.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/620eefd2441cb9c2473c98b3",
-      "listingUrl": "https://www.trustpilot.com/reviews/620eefd2441cb9c2473c98b3",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6176a124",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2021-10-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Quality products/services",
-      "titleI18n": [
-        "Quality products/services",
-        "양질의 제품/서비스"
-      ],
-      "summary": [
-        "Says IPinfo offers a wide range of quality products and services that help improve your own company.",
-        "자사 서비스를 개선하는 데 도움이 되는 다양한 고품질 제품과 서비스를 제공한다고 평가한다."
-      ],
-      "text": "Says IPinfo offers a wide range of quality products and services that help improve your own company.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/6176a124234f1b1fe5641034",
-      "listingUrl": "https://www.trustpilot.com/reviews/6176a124234f1b1fe5641034",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6130ef6e",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2021-09-02",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Awesome service, very helpful and understanding support",
-      "titleI18n": [
-        "Awesome service, very helpful and understanding support",
-        "훌륭한 서비스, 매우 친절하고 이해심 많은 지원"
-      ],
-      "summary": [
-        "A startup that needed VPN/privacy checks says IPinfo understood its budget problem and granted 10k privacy API requests per month.",
-        "VPN·프라이버시 조회가 필요했던 스타트업이 IPinfo가 예산 사정을 이해하고 월 1만 건의 프라이버시 API 요청을 지원했다고 말한다."
-      ],
-      "text": "A startup that needed VPN/privacy checks says IPinfo understood its budget problem and granted 10k privacy API requests per month.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6130ef6e9c391649d85074d7",
-      "listingUrl": "https://www.trustpilot.com/reviews/6130ef6e9c391649d85074d7",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-60db15e0",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2021-06-29",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Clean, Accurate, and Easy Domain Data",
-      "titleI18n": [
-        "Clean, Accurate, and Easy Domain Data",
-        "깔끔하고 정확하며 쉬운 도메인 데이터"
-      ],
-      "summary": [
-        "Calls the Host.io domain data easy to use and less noisy, with a higher share of real businesses than other sources reviewed.",
-        "Host.io 도메인 데이터가 쓰기 쉽고 잡음이 적으며 검토한 다른 소스보다 실제 기업 비중이 높다고 평가한다."
-      ],
-      "text": "Calls the Host.io domain data easy to use and less noisy, with a higher share of real businesses than other sources reviewed.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/60db15e0f9f487073c6e1ef0",
-      "listingUrl": "https://www.trustpilot.com/reviews/60db15e0f9f487073c6e1ef0",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-65df313b",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-02-28",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Expensive and not reliable",
-      "titleI18n": [
-        "Expensive and not reliable",
-        "비싸고 믿을 수 없음"
-      ],
-      "summary": [
-        "A one-star rating titled \"Expensive and not reliable\"; the page showed no written review body.",
-        "\"비싸고 믿을 수 없다\"는 제목의 1점 평가로, 페이지에 리뷰 본문은 표시되지 않았다."
-      ],
-      "text": "A one-star rating titled \"Expensive and not reliable\"; the page showed no written review body.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/65df313bd5ccd4920655aa05",
-      "listingUrl": "https://www.trustpilot.com/reviews/65df313bd5ccd4920655aa05",
-      "collectedAt": "2026-12-22"
-    },
-    {
       "id": "capterra-markiian",
       "companyId": "ipinfo",
       "company": "IPinfo",
@@ -296,181 +21,6 @@
       ],
       "text": "A SOC analyst values the accuracy of IP location data for security work on anomalous authentications, noting occasional false VPN positives.",
       "topic": "reliability",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-kevin",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2026-12-15",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Accurate, Easy API Testing with a Handy Dashboard",
-      "titleI18n": [
-        "Accurate, Easy API Testing with a Handy Dashboard",
-        "정확하고 쉬운 API 테스트, 편리한 대시보드"
-      ],
-      "summary": [
-        "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
-        "1년 미만 사용한 개발자가 정확한 데이터, 쉬운 API 테스트, 편리한 대시보드를 장점으로 꼽는다."
-      ],
-      "text": "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-jesse",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2021-08-25",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Everything I could want in an IP data provider!",
-      "titleI18n": [
-        "Everything I could want in an IP data provider!",
-        "IP 데이터 제공자에게 바랄 게 다 있는 서비스"
-      ],
-      "summary": [
-        "A founder of 3-5 years loves the company data endpoints as powerful and data-rich, and finds the API simple with nothing to dislike.",
-        "3~5년 사용한 창업자는 기업 데이터 엔드포인트가 강력하고 데이터가 풍부하며 API가 단순해 단점이 없다고 평가한다."
-      ],
-      "text": "A founder of 3-5 years loves the company data endpoints as powerful and data-rich, and finds the API simple with nothing to dislike.",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-brock",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2021-08-04",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Quick and Easy. Reliable",
-      "titleI18n": [
-        "Quick and Easy. Reliable",
-        "빠르고 쉽고 믿을 수 있음"
-      ],
-      "summary": [
-        "A food-production CEO says the service is super reliable and always up, with nothing to dislike.",
-        "식품 생산업 CEO가 매우 안정적이고 늘 작동하며 불만이 없다고 평가한다."
-      ],
-      "text": "A food-production CEO says the service is super reliable and always up, with nothing to dislike.",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-benjamin",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2021-08-13",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "THE ROCK",
-      "titleI18n": [
-        "THE ROCK",
-        "반석 같은 서비스"
-      ],
-      "summary": [
-        "A retailer says it is very solid and consistently reliable, but is weighing the price against other more accessible apps; misses a Chrome extension.",
-        "소매업 사장은 일관되게 믿을 만하지만 더 접근성 좋은 다른 앱들과 가격을 저울질 중이며 Chrome 확장이 없다고 아쉬워한다."
-      ],
-      "text": "A retailer says it is very solid and consistently reliable, but is weighing the price against other more accessible apps; misses a Chrome extension.",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-mike",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2021-06-28",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Clean, Accurate and Easy Domain Data",
-      "titleI18n": [
-        "Clean, Accurate and Easy Domain Data",
-        "깔끔하고 정확하며 쉬운 도메인 데이터"
-      ],
-      "summary": [
-        "A VC/PE CTO uses Host.io domain data to populate a private company database and finds it cleaner, with more real businesses than other sources.",
-        "벤처캐피털 CTO가 비상장 기업 DB 구축에 Host.io 도메인 데이터를 쓰며 다른 소스보다 잡음이 적고 실제 기업이 많다고 평가한다."
-      ],
-      "text": "A VC/PE CTO uses Host.io domain data to populate a private company database and finds it cleaner, with more real businesses than other sources.",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-mariappan",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2021-08-04",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Good software to track IP",
-      "titleI18n": [
-        "Good software to track IP",
-        "IP 추적에 좋은 소프트웨어"
-      ],
-      "summary": [
-        "Likes the IP tracking and country-based features but says the API is hard to integrate and sometimes does not work properly on .NET websites.",
-        "IP 추적과 국가 기반 기능은 좋아하지만 API 통합이 어렵고 .NET 웹사이트에서 종종 제대로 작동하지 않는다고 말한다."
-      ],
-      "text": "Likes the IP tracking and country-based features but says the API is hard to integrate and sometimes does not work properly on .NET websites.",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "capterra-tom",
-      "companyId": "ipinfo",
-      "company": "IPinfo",
-      "platform": "Capterra",
-      "rating": 5,
-      "date": "2022-08-23",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Great team - great support really go out of their way to help",
-      "titleI18n": [
-        "Great team - great support really go out of their way to help",
-        "훌륭한 팀, 지원이 정말 적극적으로 도와줌"
-      ],
-      "summary": [
-        "Says redirects were vital and real-time data gave valuable insight, but warns you definitely need technical help for deployment.",
-        "리다이렉트가 핵심이었고 실시간 데이터가 큰 인사이트를 줬지만, 배포에는 기술 지원이 꼭 필요하다고 경고한다."
-      ],
-      "text": "Says redirects were vital and real-time data gave valuable insight, but warns you definitely need technical help for deployment.",
-      "topic": "support",
       "url": "https://www.capterra.com/p/227725/IPinfo/",
       "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
       "collectedAt": "2026-12-22"
@@ -501,29 +51,404 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "g2-ipinfo-benny-m",
+      "id": "st-8c6ca6254f2d",
       "companyId": "ipinfo",
       "company": "IPinfo",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2023-12-06",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-12-18",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Make my task easy as Network Administrator",
+      "title": "Accurate IP Location Detection You Can Trust",
       "titleI18n": [
-        "Make my task easy as Network Administrator",
-        "네트워크 관리자 업무를 수월하게"
+        "Accurate IP Location Detection You Can Trust",
+        "믿고 쓰는 정확한 IP 위치 탐지"
       ],
       "summary": [
-        "An enterprise network engineer uses IPinfo to identify foreign IPs on the corporate network and decide which sites and countries clients can reach; found nothing unusable even on the free account.",
-        "대기업 네트워크 엔지니어가 사내망의 해외 IP를 식별하고 접근 가능한 사이트·국가를 판단하는 데 쓰며, 무료 계정에서도 못 쓸 기능이 없다고 평가한다."
+        "What do you like best about IPinfo? Appreciate the accuracy of IP locations! What do you dislike about IPinfo? Some False Positives here and there about VPN usage, however not that often!",
+        "IP 위치 정확도가 좋습니다. VPN 사용과 관련해 가끔 오탐이 있긴 하지만 자주 있는 일은 아니에요. 비정상 인증 같은 보안 문제를 해결하는 데 도움이 됩니다."
       ],
-      "text": "An enterprise network engineer uses IPinfo to identify foreign IPs on the corporate network and decide which sites and countries clients can reach; found nothing unusable even on the free account.",
+      "text": "What do you like best about IPinfo? Appreciate the accuracy of IP locations! What do you dislike about IPinfo? Some False Positives here and there about VPN usage, however not that often!",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/ip-info-ipinfo/reviews?page=8",
-      "listingUrl": "https://www.g2.com/products/ip-info-ipinfo/reviews?page=8",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "capterra-kevin",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Accurate, Easy API Testing with a Handy Dashboard",
+      "titleI18n": [
+        "Accurate, Easy API Testing with a Handy Dashboard",
+        "정확하고 쉬운 API 테스트, 편리한 대시보드"
+      ],
+      "summary": [
+        "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
+        "1년 미만 사용한 개발자가 정확한 데이터, 쉬운 API 테스트, 편리한 대시보드를 장점으로 꼽는다."
+      ],
+      "text": "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/",
       "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Accurate, Easy API Testing with a Handy Dashboard",
+      "titleI18n": [
+        "Accurate, Easy API Testing with a Handy Dashboard",
+        "대시보드 덕에 정확한 데이터와 쉬운 API 테스트"
+      ],
+      "summary": [
+        "I like the accuracy and how easy it is to test the APIs, and having a dashboard is a nice addition as well. What do you dislike about IPinfo? Feature flags require contacting support to get access.",
+        "정확하고 API 테스트도 쉬워요. 대시보드가 있는 것도 좋습니다. 다만 피처 플래그는 지원팀에 문의해야 열어줍니다."
+      ],
+      "text": "I like the accuracy and how easy it is to test the APIs, and having a dashboard is a nice addition as well. What do you dislike about IPinfo? Feature flags require contacting support to get access.",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-12-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Accurate ISP and Location Data with No Issues So Far",
+      "titleI18n": [
+        "Accurate ISP and Location Data with No Issues So Far",
+        "아직까지 문제없는 정확한 ISP·위치 데이터"
+      ],
+      "summary": [
+        "No issues so far. It’s accurate with ISP info and their location data. What do you dislike about IPinfo? Sometimes it’s unreliable on mobile IPs. Sometimes key data is paywalled, which makes it harder to use when I need full access.",
+        "지금까지 문제는 없고 ISP 정보와 위치 데이터가 정확합니다. 다만 모바일 IP에서는 가끔 불안정하고, 핵심 데이터 일부가 유료라 전체 접근이 필요할 때 불편합니다."
+      ],
+      "text": "No issues so far. It’s accurate with ISP info and their location data. What do you dislike about IPinfo? Sometimes it’s unreliable on mobile IPs. Sometimes key data is paywalled, which makes it harder to use when I need full access.",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-cb8a9d831bac",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-12",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Detect the API tier",
+      "titleI18n": [
+        "Detect the API tier",
+        "연동 프로그램이 API 등급을 알 수 없다"
+      ],
+      "summary": [
+        "How can the tier - Lite, Core, Plus - be detected by the software that integrates with IPInfo but has no idea what the actual user is subscribed for? ... You put the onus of knowing the tier ... on the integration developer and the actual user.",
+        "연동 소프트웨어가 사용자가 Lite·Core·Plus 중 어느 등급인지 알 방법이 없습니다. IPResponse가 등급에 따라 다른 모델을 돌려줘서 등급을 알아내는 로직을 따로 만들어야 합니다. 등급을 아는 책임이 연동 개발자와 사용자에게 넘어갑니다."
+      ],
+      "text": "How can the tier - Lite, Core, Plus - be detected by the software that integrates with IPInfo but has no idea what the actual user is subscribed for? ... You put the onus of knowing the tier ... on the integration developer and the actual user.",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/csharp/issues/44",
+      "listingUrl": "https://github.com/ipinfo/csharp/issues/44",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Capterra",
+      "rating": 5,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Great API Data and Geolocation Services",
+      "titleI18n": [
+        "Great API Data and Geolocation Services",
+        "훌륭한 API 데이터와 지오로케이션 서비스"
+      ],
+      "summary": [
+        "I like the api data and the geolocation services What do you dislike about IPinfo? anything i like everything about this service",
+        "API 데이터와 지오로케이션 서비스가 마음에 들어요. 아쉬운 점은 없고 이 서비스의 모든 게 좋습니다."
+      ],
+      "text": "I like the api data and the geolocation services What do you dislike about IPinfo? anything i like everything about this service",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "listingUrl": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-88d5556dd29b",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Hacker News",
+      "rating": 5,
+      "date": "2026-12-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "A fond IPinfo user thanks the team for the State of the Internet report",
+      "titleI18n": [
+        "A fond IPinfo user thanks the team for the State of the Internet report",
+        "IPinfo 오래된 사용자가 전하는 감사 인사"
+      ],
+      "summary": [
+        "This is quite impressive! As a fond user of IPinfo, thanks for your service!!",
+        "정말 인상적이네요! IPinfo를 애용하는 사용자로서 감사 인사를 전합니다!!"
+      ],
+      "text": "This is quite impressive! As a fond user of IPinfo, thanks for your service!!",
+      "topic": "value",
+      "url": "https://news.ycombinator.com/item?id=50817018",
+      "listingUrl": "https://news.ycombinator.com/item?id=50817018",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-a874b1268285",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "/releases/latest resolves to a per-binary tag (currently range2ip), not the suite version",
+      "titleI18n": [
+        "/releases/latest resolves to a per-binary tag (currently range2ip), not the suite version",
+        "releases/latest가 전체 버전이 아닌 개별 바이너리 태그를 가리킴"
+      ],
+      "summary": [
+        "GitHub picks the most recently published non-prerelease release as \"latest\", so https://github.com/ipinfo/cli/releases/latest currently redirects to range2ip-3.3.4. Downstream tooling that resolves the version from that redirect (a common packaging pattern) gets the wrong tag and cannot reliably locate ipinfo_<version>_linux_amd64.tar.gz.",
+        "바이너리마다 릴리스를 따로 내다 보니 GitHub이 가장 최근 릴리스를 latest로 잡아 releases/latest가 range2ip-3.3.4로 넘어갑니다. 이 리다이렉트로 버전을 읽는 배포 도구는 엉뚱한 태그를 받아 설치 파일을 찾지 못합니다."
+      ],
+      "text": "GitHub picks the most recently published non-prerelease release as \"latest\", so https://github.com/ipinfo/cli/releases/latest currently redirects to range2ip-3.3.4. Downstream tooling that resolves the version from that redirect (a common packaging pattern) gets the wrong tag and cannot reliably locate ipinfo_<version>_linux_amd64.tar.gz.",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/cli/issues/259",
+      "listingUrl": "https://github.com/ipinfo/cli/issues/259",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-d0d1ee4b410e",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Hacker News",
+      "rating": 2,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Is ipinfo.io's residential proxy flag reliable, or a false positive?",
+      "titleI18n": [
+        "Is ipinfo.io's residential proxy flag reliable, or a false positive?",
+        "IPinfo의 주거용 프록시 판별, 믿어도 되나?"
+      ],
+      "summary": [
+        "I'd like to know how to reliably detect whether a machine serves as a residential proxy. For example, ipinfo.io flags any ProtonVPN connection from my machine as residential proxy but how do I know it's not a false positive?",
+        "어떤 머신이 주거용 프록시인지 안정적으로 탐지하는 방법이 궁금합니다. 예를 들어 ipinfo.io는 제 컴퓨터의 ProtonVPN 연결을 모두 주거용 프록시로 표시하는데, 이게 오탐이 아니라는 걸 어떻게 알 수 있을까요?"
+      ],
+      "text": "I'd like to know how to reliably detect whether a machine serves as a residential proxy. For example, ipinfo.io flags any ProtonVPN connection from my machine as residential proxy but how do I know it's not a false positive?",
+      "topic": "reliability",
+      "url": "https://news.ycombinator.com/item?id=50376930",
+      "listingUrl": "https://news.ycombinator.com/item?id=50376930",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-1ecf17ff3b30",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "Hacker News",
+      "rating": 2,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "ipinfo.io data page flashes a stretched image on load",
+      "titleI18n": [
+        "ipinfo.io data page flashes a stretched image on load",
+        "IPinfo 데이터 페이지 로딩 때 커다란 이미지가 번쩍"
+      ],
+      "summary": [
+        "Freaky. They have a page explaining the concept (https://ipinfo.io/data/residential-proxy); when I checked it, there was a FOUC showing a full-screen, stretched image of what I think was Dario Amodei's face.",
+        "황당하네요. 개념 설명 페이지(ipinfo.io/data/residential-proxy)를 열어보니 로딩 중에 화면 가득 늘어난 이미지가 번쩍였는데, 아마 다리오 아모데이 얼굴 같았습니다."
+      ],
+      "text": "Freaky. They have a page explaining the concept (https://ipinfo.io/data/residential-proxy); when I checked it, there was a FOUC showing a full-screen, stretched image of what I think was Dario Amodei's face.",
+      "topic": "reliability",
+      "url": "https://news.ycombinator.com/item?id=50373285",
+      "listingUrl": "https://news.ycombinator.com/item?id=50373285",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-235fab7e6898",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Response is never closed when the API returns 429, leaking connections",
+      "titleI18n": [
+        "Response is never closed when the API returns 429, leaking connections",
+        "API가 429를 돌려줄 때 응답을 닫지 않아 커넥션이 샘"
+      ],
+      "summary": [
+        "BaseRequest.handleRequest throws RateLimitedException on a 429 without closing the Response. OkHttp never gets the connection back... We hit this when our account ran past its monthly quota. Every lookup came back 429",
+        "API가 429를 반환하면 RateLimitedException을 던지면서 Response를 닫지 않아 OkHttp가 커넥션을 돌려받지 못합니다. 월 할당량을 넘겨 모든 조회가 429가 되면서 커넥션 누수 경고가 쏟아졌습니다."
+      ],
+      "text": "BaseRequest.handleRequest throws RateLimitedException on a 429 without closing the Response. OkHttp never gets the connection back... We hit this when our account ran past its monthly quota. Every lookup came back 429",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/java/issues/67",
+      "listingUrl": "https://github.com/ipinfo/java/issues/67",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-790d7d3acfa0",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Powershell script is having code error which leads to execution file not found error",
+      "titleI18n": [
+        "Powershell script is having code error which leads to execution file not found error",
+        "PowerShell 설치 스크립트 오류로 실행 파일을 찾지 못함"
+      ],
+      "summary": [
+        "While installing the CLI using the powershell, following is the code snippet order that it is executed. - Download from Github - Unblock the zipfile (any signature problems disappear) - unzip the downloaded zip into the destination folder LOCALAPPDATA\\ipinfo",
+        "PowerShell로 CLI를 설치하는데 스크립트 오류가 나서 실행 파일을 찾지 못하는 오류가 납니다. 다운로드 후 압축 해제, 기존 ipinfo.exe 삭제, 이름 변경 순서에서 문제가 생깁니다."
+      ],
+      "text": "While installing the CLI using the powershell, following is the code snippet order that it is executed. - Download from Github - Unblock the zipfile (any signature problems disappear) - unzip the downloaded zip into the destination folder LOCALAPPDATA\\ipinfo",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/cli/issues/256",
+      "listingUrl": "https://github.com/ipinfo/cli/issues/256",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-f247e75b2619",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "macos installer assumes darwin_amd64 for all Mac installs",
+      "titleI18n": [
+        "macos installer assumes darwin_amd64 for all Mac installs",
+        "macOS 설치 프로그램이 모든 Mac을 Intel용으로 가정"
+      ],
+      "summary": [
+        "I upgraded the other day and mmdbctl stopped working with a bad CPU type in executable: mmdbctl error message. Apparently in the upgrade Rosetta gets uninstalled, and can be reinstalled, but it's probably a good idea to make the Mac installer a bit more flexible.",
+        "Apple Silicon Mac에서 업데이트 후 mmdbctl이 \"bad CPU type in executable\" 오류로 동작을 멈췄습니다. 설치 프로그램이 darwin_amd64만 가정하고 있어서 더 유연하게 바꿀 필요가 있습니다."
+      ],
+      "text": "I upgraded the other day and mmdbctl stopped working with a bad CPU type in executable: mmdbctl error message. Apparently in the upgrade Rosetta gets uninstalled, and can be reinstalled, but it's probably a good idea to make the Mac installer a bit more flexible.",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/mmdbctl/issues/54",
+      "listingUrl": "https://github.com/ipinfo/mmdbctl/issues/54",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-f17cd3b2d8a3",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-09-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "quota crashing cli on >100% usage (coming from API?)",
+      "titleI18n": [
+        "quota crashing cli on >100% usage (coming from API?)",
+        "할당량 100%를 넘으면 CLI가 패닉으로 죽음"
+      ],
+      "summary": [
+        "ipinfo cli 3.3.2 got this today after a fat-fingered query for a /16 subnet resulted in 65k+ queries being sent to the API before I could hit ^c note the 101% of total 50000 used line... panic: strings: negative Repeat count",
+        "실수로 /16 서브넷을 조회해 6만5천 건 넘는 요청이 나가면서 할당량이 101%가 됐고, CLI가 \"strings: negative Repeat count\" 패닉으로 죽었습니다."
+      ],
+      "text": "ipinfo cli 3.3.2 got this today after a fat-fingered query for a /16 subnet resulted in 65k+ queries being sent to the API before I could hit ^c note the 101% of total 50000 used line... panic: strings: negative Repeat count",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/cli/issues/255",
+      "listingUrl": "https://github.com/ipinfo/cli/issues/255",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-1e9b99ba7ec1",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Add snake_cased function aliases in __init__.py",
+      "titleI18n": [
+        "Add snake_cased function aliases in __init__.py",
+        "파이썬 함수명이 snake_case가 아니라 불편"
+      ],
+      "summary": [
+        "The standard naming convention for Python function names is snake_case, as stated in Python's official style guide. Currently, the functions in __init__.py use lowerCamelCase (aka mixedCase)",
+        "파이썬 공식 스타일 가이드는 함수명에 snake_case를 쓰도록 하는데, 이 라이브러리의 함수들은 lowerCamelCase를 쓰고 있어 snake_case 별칭을 추가해 달라는 요청입니다."
+      ],
+      "text": "The standard naming convention for Python function names is snake_case, as stated in Python's official style guide. Currently, the functions in __init__.py use lowerCamelCase (aka mixedCase)",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/python/issues/136",
+      "listingUrl": "https://github.com/ipinfo/python/issues/136",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-173641ec7cb3",
+      "companyId": "ipinfo",
+      "company": "IPinfo",
+      "platform": "GitHub",
+      "rating": 1,
+      "date": "2026-08-17",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Initialization fails in Rails 8.1.3 with ArgumentError: wrong number of arguments (given 3, expected 1..2)",
+      "titleI18n": [
+        "Initialization fails in Rails 8.1.3 with ArgumentError: wrong number of arguments (given 3, expected 1..2)",
+        "Rails 8.1.3에서 초기화 오류로 배포 실패"
+      ],
+      "summary": [
+        "Deploying a new (rewritten) app to Heroku I get the following: ArgumentError: wrong number of arguments (given 3, expected 1..2) (ArgumentError)",
+        "새로 만든 앱을 Heroku에 배포하니 \"wrong number of arguments (given 3, expected 1..2)\" ArgumentError가 나면서 ipinfo-rails 초기화가 실패합니다."
+      ],
+      "text": "Deploying a new (rewritten) app to Heroku I get the following: ArgumentError: wrong number of arguments (given 3, expected 1..2) (ArgumentError)",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/rails/issues/20",
+      "listingUrl": "https://github.com/ipinfo/rails/issues/20",
+      "collectedAt": "2026-12-24"
     }
   ],
   "ratings": [
@@ -627,154 +552,29 @@
   ],
   "competitorReviews": [
     {
-      "id": "tp-6af1be8d",
-      "companyId": "maxmind",
-      "company": "MaxMind",
+      "id": "st-d13f4d2b321b",
+      "companyId": "ipqualityscore",
+      "company": "IPQualityScore",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2026-11-09",
+      "date": "2026-12-21",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "​So much for 'high-accuracy' IP…",
+      "title": "Spam from sales rep...",
       "titleI18n": [
-        "​So much for 'high-accuracy' IP…",
-        "'고정밀' IP 지오로케이션이라더니…"
+        "Spam from sales rep...",
+        "영업 담당자의 스팸 수준 영업"
       ],
       "summary": [
-        "Challenges MaxMind and IP2Location \"high-accuracy\" claims, saying one Wisconsin IP is pinned across Texas, California, Iowa, Indiana and Illinois.",
-        "MaxMind와 IP2Location의 '고정밀' 주장에 반박하며, 위스콘신 IP 하나가 텍사스·캘리포니아·아이오와·인디애나·일리노이로 제각각 찍힌다고 지적한다."
+        "That's the most aggressive and annoying sales tactic I've ever experienced. I wanted to try out the service and got bombarded with emails and calls on my phone and messages on Linkedin... Even if the service was right for me I wound't use it after that!",
+        "지금까지 겪어본 것 중 가장 공격적이고 짜증 나는 영업이었습니다. 서비스를 써보려 했더니 이메일과 전화, 링크드인 메시지가 쏟아졌어요. 서비스가 맞더라도 이런 뒤에는 쓰지 않겠습니다."
       ],
-      "text": "Challenges MaxMind and IP2Location \"high-accuracy\" claims, saying one Wisconsin IP is pinned across Texas, California, Iowa, Indiana and Illinois.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
-      "listingUrl": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-68df208a",
-      "companyId": "maxmind",
-      "company": "MaxMind",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-10-02",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Wrong location",
-      "titleI18n": [
-        "Wrong location",
-        "잘못된 위치"
-      ],
-      "summary": [
-        "Says every time their IP changes they must ask for a geolocation correction because everyone else has the location right.",
-        "IP가 바뀔 때마다 위치를 바로잡아 달라고 요청해야 하며 다른 업체들은 다 맞힌다고 말한다."
-      ],
-      "text": "Says every time their IP changes they must ask for a geolocation correction because everyone else has the location right.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/68df208a78e93c5c74cfaf93",
-      "listingUrl": "https://www.trustpilot.com/reviews/68df208a78e93c5c74cfaf93",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-66d870d9",
-      "companyId": "maxmind",
-      "company": "MaxMind",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-01-01",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "They are harassing my business",
-      "titleI18n": [
-        "They are harassing my business",
-        "우리 사업체를 괴롭힌다"
-      ],
-      "summary": [
-        "Claims MaxMind filed abusive, fake DMCA complaints with their hosting provider accusing them of being a competitor and using its data.",
-        "MaxMind가 경쟁자라며 자사 데이터를 쓴다고 주장하며 호스팅 업체에 부당한 허위 DMCA 신고를 반복했다고 주장한다."
-      ],
-      "text": "Claims MaxMind filed abusive, fake DMCA complaints with their hosting provider accusing them of being a competitor and using its data.",
+      "text": "That's the most aggressive and annoying sales tactic I've ever experienced. I wanted to try out the service and got bombarded with emails and calls on my phone and messages on Linkedin... Even if the service was right for me I wound't use it after that!",
       "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/66d870d93b93e51fb8d10651",
-      "listingUrl": "https://www.trustpilot.com/reviews/66d870d93b93e51fb8d10651",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-667a018c",
-      "companyId": "maxmind",
-      "company": "MaxMind",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-06-24",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "No longer using MaxMind. Way too greedy.",
-      "titleI18n": [
-        "No longer using MaxMind. Way too greedy.",
-        "이제 MaxMind는 안 쓴다, 너무 탐욕스럽다"
-      ],
-      "summary": [
-        "A 10-year database customer was told the EULA no longer allows updates unless they buy a $10,000 database or move to the new API service; they cancelled.",
-        "10년간 DB를 써온 고객이 1만 달러짜리 DB를 사거나 새 API로 옮기지 않으면 갱신이 안 된다는 통보를 받고 이탈했다고 말한다."
-      ],
-      "text": "A 10-year database customer was told the EULA no longer allows updates unless they buy a $10,000 database or move to the new API service; they cancelled.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/667a018c2e47d7d4bbf68866",
-      "listingUrl": "https://www.trustpilot.com/reviews/667a018c2e47d7d4bbf68866",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6581afdd",
-      "companyId": "maxmind",
-      "company": "MaxMind",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2023-12-18",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "So I put in a request for the free…",
-      "titleI18n": [
-        "So I put in a request for the free…",
-        "무료 체험을 신청했더니…"
-      ],
-      "summary": [
-        "After weeks of waiting on a free-trial request, the sales team refused to process the request or answer further emails.",
-        "무료 체험 요청 후 몇 주를 기다렸더니 영업팀이 요청을 처리할 수 없다는 답만 보내고 추가 문의를 무시했다고 말한다."
-      ],
-      "text": "After weeks of waiting on a free-trial request, the sales team refused to process the request or answer further emails.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6581afdd5fd16107ede23099",
-      "listingUrl": "https://www.trustpilot.com/reviews/6581afdd5fd16107ede23099",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6413c982",
-      "companyId": "maxmind",
-      "company": "MaxMind",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2023-03-01",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Best IP DB",
-      "titleI18n": [
-        "Best IP DB",
-        "최고의 IP DB"
-      ],
-      "summary": [
-        "The one positive Trustpilot review: easiest IP database for updating subnets, with a simple form to update whole ranges quickly.",
-        "유일한 긍정 리뷰로, 서브넷 갱신이 가장 쉬운 IP DB이며 전체 대역을 빠르게 고칠 수 있는 간단한 폼이 있다고 평가한다."
-      ],
-      "text": "The one positive Trustpilot review: easiest IP database for updating subnets, with a simple form to update whole ranges quickly.",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/6413c98258a4ab3200d74807",
-      "listingUrl": "https://www.trustpilot.com/reviews/6413c98258a4ab3200d74807",
-      "collectedAt": "2026-12-22"
+      "url": "https://www.trustpilot.com/reviews/6b290ea09fd1cd838a1a9e89",
+      "listingUrl": "https://www.trustpilot.com/reviews/6b290ea09fd1cd838a1a9e89",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "g2-mm-14391440",
@@ -802,6 +602,181 @@
       "collectedAt": "2026-12-22"
     },
     {
+      "id": "st-e3aa005315f3",
+      "companyId": "maxmind",
+      "company": "MaxMind GeoIP",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-12-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Update 8.0.0-3.el9 Does not Report Version",
+      "titleI18n": [
+        "Update 8.0.0-3.el9 Does not Report Version",
+        "8.0.0-3.el9 업데이트 후 버전이 표시되지 않음"
+      ],
+      "summary": [
+        "After updating, command geoipupdate -V only outputs this: # geoipupdate -V geoipupdate (devel) (linux-amd64)",
+        "8.0.0-3.el9로 업데이트한 뒤 geoipupdate -V를 실행하면 \"geoipupdate (devel) (linux-amd64)\"만 출력되고 실제 버전이 나오지 않습니다."
+      ],
+      "text": "After updating, command geoipupdate -V only outputs this: # geoipupdate -V geoipupdate (devel) (linux-amd64)",
+      "topic": "reliability",
+      "url": "https://github.com/maxmind/geoipupdate/issues/601",
+      "listingUrl": "https://github.com/maxmind/geoipupdate/issues/601",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-de67e0b46cf0",
+      "companyId": "maxmind",
+      "company": "MaxMind GeoIP",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-30",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Issue with IPv6 and aliased network",
+      "titleI18n": [
+        "Issue with IPv6 and aliased network",
+        "IPv6 별칭 네트워크에서 mmdb 합치기 오류"
+      ],
+      "summary": [
+        "I want to merge two mmdb databases to one and get the error related to IPv6 and an aliased network. ... error=\"merging databases: writing range 2001::-2001:0:ffff:ffff:ffff:ffff:ffff:ffff: ... attempt to insert 2001::/32 into 2001::/32",
+        "mmdb 데이터베이스 두 개를 하나로 합치려는데 IPv6와 별칭 네트워크 관련 오류가 납니다. 2001::/32 범위를 같은 범위에 넣으려 한다는 변환 오류로 실패합니다."
+      ],
+      "text": "I want to merge two mmdb databases to one and get the error related to IPv6 and an aliased network. ... error=\"merging databases: writing range 2001::-2001:0:ffff:ffff:ffff:ffff:ffff:ffff: ... attempt to insert 2001::/32 into 2001::/32",
+      "topic": "reliability",
+      "url": "https://github.com/maxmind/mmdbconvert/issues/160",
+      "listingUrl": "https://github.com/maxmind/mmdbconvert/issues/160",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-e6d682eb6134",
+      "companyId": "maxmind",
+      "company": "MaxMind GeoIP",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "So much for 'high-accuracy' IP geolocation",
+      "titleI18n": [
+        "So much for 'high-accuracy' IP geolocation",
+        "'고정밀' IP 지오로케이션이라더니"
+      ],
+      "summary": [
+        "So much for 'high-accuracy' IP geolocation. MaxMind and IP2Location have an IP in Wisconsin (12.74.222.53 / 2600:387:15:2c36::5) pinned everywhere from Texas and California to Iowa, Indiana, and Illinois. Routing hub guesses aren't precision data!",
+        "위스콘신에 있는 IP를 MaxMind와 IP2Location이 텍사스, 캘리포니아, 아이오와, 인디애나, 일리노이 등 곳곳으로 잡아 놓았습니다. 라우팅 허브를 추측한 건 정밀 데이터가 아닙니다."
+      ],
+      "text": "So much for 'high-accuracy' IP geolocation. MaxMind and IP2Location have an IP in Wisconsin (12.74.222.53 / 2600:387:15:2c36::5) pinned everywhere from Texas and California to Iowa, Indiana, and Illinois. Routing hub guesses aren't precision data!",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-53c41d81fae9",
+      "companyId": "ip2location",
+      "company": "IP2Location",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-11-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "No type declarations for the `require` entry under node16/nodenext",
+      "titleI18n": [
+        "No type declarations for the `require` entry under node16/nodenext",
+        "node16/nodenext에서 require 진입점 타입 선언이 없음"
+      ],
+      "summary": [
+        "Importing ip2location-io-nodejs from CommonJS TypeScript under node16 or nodenext fails with TS7016 because exports[\".\"].require has no types condition or matching .d.cts declaration file.",
+        "node16이나 nodenext 설정의 CommonJS TypeScript에서 ip2location-io-nodejs를 불러오면 TS7016 오류가 납니다. exports의 require 조건에 types가 없고 대응하는 .d.cts 선언 파일도 없기 때문입니다."
+      ],
+      "text": "Importing ip2location-io-nodejs from CommonJS TypeScript under node16 or nodenext fails with TS7016 because exports[\".\"].require has no types condition or matching .d.cts declaration file.",
+      "topic": "onboarding",
+      "url": "https://github.com/ip2location/ip2location-io-nodejs/issues/3",
+      "listingUrl": "https://github.com/ip2location/ip2location-io-nodejs/issues/3",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "tp-6af1be8d",
+      "companyId": "maxmind",
+      "company": "MaxMind",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-11-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "​So much for 'high-accuracy' IP…",
+      "titleI18n": [
+        "​So much for 'high-accuracy' IP…",
+        "'고정밀' IP 지오로케이션이라더니…"
+      ],
+      "summary": [
+        "Challenges MaxMind and IP2Location \"high-accuracy\" claims, saying one Wisconsin IP is pinned across Texas, California, Iowa, Indiana and Illinois.",
+        "MaxMind와 IP2Location의 '고정밀' 주장에 반박하며, 위스콘신 IP 하나가 텍사스·캘리포니아·아이오와·인디애나·일리노이로 제각각 찍힌다고 지적한다."
+      ],
+      "text": "Challenges MaxMind and IP2Location \"high-accuracy\" claims, saying one Wisconsin IP is pinned across Texas, California, Iowa, Indiana and Illinois.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
+      "listingUrl": "https://www.trustpilot.com/reviews/6af1be8d30bae503dc252286",
+      "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-bb9052d09fab",
+      "companyId": "ip2location",
+      "company": "IP2Location",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Wrong reporting + no reply from support.",
+      "titleI18n": [
+        "Wrong reporting + no reply from support.",
+        "잘못된 판정, 그리고 지원팀 무응답"
+      ],
+      "summary": [
+        "My IP is incorrectly flagged as datacenter/hosting, even though I use my ISP’s router and have no server or hosting setup. Support has not replied, and the report remains uncorrected. ... Overall, many fields seem unreliable.",
+        "ISP 공유기만 쓰고 서버나 호스팅은 전혀 없는데 제 IP가 데이터센터/호스팅으로 잘못 분류됩니다. 지원팀은 답이 없고 신고도 고쳐지지 않았어요. 여러 필드가 신뢰하기 어렵습니다."
+      ],
+      "text": "My IP is incorrectly flagged as datacenter/hosting, even though I use my ISP’s router and have no server or hosting setup. Support has not replied, and the report remains uncorrected. ... Overall, many fields seem unreliable.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ad986dc7186109e38ab29ef",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ad986dc7186109e38ab29ef",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-240678ab7ec7",
+      "companyId": "ip2location",
+      "company": "IP2Location",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Wrong country code FAE airport",
+      "titleI18n": [
+        "Wrong country code FAE airport",
+        "FAE 공항 국가 코드가 잘못됨"
+      ],
+      "summary": [
+        "I came across a minor mistake in the csv file: the country code of Vagar Airport FAE/EKVG is now FK (Falkland Islands (Malvinas)) but should be FO (Faroe Islands). Very helpful file otherwise, thanks!",
+        "CSV 파일에서 사소한 오류를 발견했습니다. 보가르 공항(FAE/EKVG)의 국가 코드가 현재 FK(포클랜드 제도)로 되어 있는데 FO(페로 제도)여야 합니다. 그 외에는 아주 유용한 파일이에요."
+      ],
+      "text": "I came across a minor mistake in the csv file: the country code of Vagar Airport FAE/EKVG is now FK (Falkland Islands (Malvinas)) but should be FO (Faroe Islands). Very helpful file otherwise, thanks!",
+      "topic": "reliability",
+      "url": "https://github.com/ip2location/ip2location-iata-icao/issues/63",
+      "listingUrl": "https://github.com/ip2location/ip2location-iata-icao/issues/63",
+      "collectedAt": "2026-12-24"
+    },
+    {
       "id": "tp-6ad986dc",
       "companyId": "ip2location",
       "company": "IP2Location",
@@ -825,6 +800,131 @@
       "url": "https://www.trustpilot.com/reviews/6ad986dc7186109e38ab29ef",
       "listingUrl": "https://www.trustpilot.com/reviews/6ad986dc7186109e38ab29ef",
       "collectedAt": "2026-12-22"
+    },
+    {
+      "id": "st-377fa02cd0b9",
+      "companyId": "ip2location",
+      "company": "IP2Location",
+      "platform": "Reddit",
+      "rating": 2,
+      "date": "2026-10-09",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "ip2location shows a location of Cardiff Wales with an IP address from California",
+      "titleI18n": [
+        "ip2location shows a location of Cardiff Wales with an IP address from California",
+        "캘리포니아 IP인데 IP2Location은 웨일스 카디프로 표시"
+      ],
+      "summary": [
+        "The subject says it all. I believe ip2location is the only service doing this. Could this be a database glitch?",
+        "제목이 전부입니다. 다른 서비스는 이러지 않는데 ip2location만 이럽니다. 데이터베이스 오류일까요?"
+      ],
+      "text": "The subject says it all. I believe ip2location is the only service doing this. Could this be a database glitch?",
+      "topic": "reliability",
+      "url": "https://www.reddit.com/r/ip2location/comments/1x1nwq9/",
+      "listingUrl": "https://www.reddit.com/r/ip2location/comments/1x1nwq9/",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-630417197c14",
+      "companyId": "maxmind",
+      "company": "MaxMind GeoIP",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-10-06",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "download behavior/locations: /usr/local/share/GeoIP vs. /usr/share/GeoIP",
+      "titleI18n": [
+        "download behavior/locations: /usr/local/share/GeoIP vs. /usr/share/GeoIP",
+        "geoipupdate 다운로드 경로가 달라 혼란"
+      ],
+      "summary": [
+        "I'm using the docker with no version specified in the compose file but: geoipupdate 8.0.0 ... When I run this manually with a -v flag to test things are working I see: ... Using database directory /usr/local/share/GeoIP",
+        "compose 파일에서 버전을 지정하지 않고 도커로 geoipupdate 8.0.0을 쓰고 있습니다. -v 플래그로 직접 실행해 확인해 보니 데이터베이스 디렉터리를 /usr/local/share/GeoIP로 잡는데, 기대한 경로와 달라 동작 확인이 어렵습니다."
+      ],
+      "text": "I'm using the docker with no version specified in the compose file but: geoipupdate 8.0.0 ... When I run this manually with a -v flag to test things are working I see: ... Using database directory /usr/local/share/GeoIP",
+      "topic": "onboarding",
+      "url": "https://github.com/maxmind/geoipupdate/issues/565",
+      "listingUrl": "https://github.com/maxmind/geoipupdate/issues/565",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-2eaee2781d15",
+      "companyId": "ipqualityscore",
+      "company": "IPQualityScore",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-10-02",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I just built my website and I just went…",
+      "titleI18n": [
+        "I just built my website and I just went…",
+        "새로 만든 사이트가 피싱으로 몰림"
+      ],
+      "summary": [
+        "I just built my website and I just went to check to see how my site checks out and it's rated low and accusations that we are phishing. Our website isn't used to market or obtain any information from anyone. The FRAUD is this site itself.",
+        "새로 만든 웹사이트를 점검해 봤더니 점수가 낮고 피싱이라는 누명을 씌웁니다. 저희 사이트는 어떤 정보도 수집하지 않습니다. 사기인 건 이 사이트 자체입니다."
+      ],
+      "text": "I just built my website and I just went to check to see how my site checks out and it's rated low and accusations that we are phishing. Our website isn't used to market or obtain any information from anyone. The FRAUD is this site itself.",
+      "topic": "reliability",
+      "url": "https://www.trustpilot.com/reviews/6ac0286317593f7bbf2a2bb5",
+      "listingUrl": "https://www.trustpilot.com/reviews/6ac0286317593f7bbf2a2bb5",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-60fa1458d781",
+      "companyId": "ip2location",
+      "company": "IP2Location",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-09-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Issues Bug Report / Feature Request: Database handling and error handling",
+      "titleI18n": [
+        "Issues Bug Report / Feature Request: Database handling and error handling",
+        "데이터베이스가 없으면 Matomo 전체가 멈춤"
+      ],
+      "summary": [
+        "When the IP2Location database is missing or cannot be opened correctly, the IP2Location plugin can cause complete Matomo hangs/freezes instead of simply reporting that the required database is unavailable.",
+        "IP2Location 데이터베이스가 없거나 제대로 열리지 않으면, 플러그인이 \"데이터베이스를 사용할 수 없다\"고 알려주는 대신 Matomo 전체를 멈추게 만듭니다."
+      ],
+      "text": "When the IP2Location database is missing or cannot be opened correctly, the IP2Location plugin can cause complete Matomo hangs/freezes instead of simply reporting that the required database is unavailable.",
+      "topic": "reliability",
+      "url": "https://github.com/ip2location/ip2location-piwik/issues/119",
+      "listingUrl": "https://github.com/ip2location/ip2location-piwik/issues/119",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-0d8eea18f2fc",
+      "companyId": "ipqualityscore",
+      "company": "IPQualityScore",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Falsely marks my website as a scam",
+      "titleI18n": [
+        "Falsely marks my website as a scam",
+        "웹사이트를 사기로 잘못 표시"
+      ],
+      "summary": [
+        "Falsely marks my website as a scam. Filed a request for manual check - nothing. I didn't get any replies or any communication whatsoever. My site is freshly launched and this false classification pinned on my site is hurting my business.",
+        "웹사이트를 사기로 잘못 표시해 놓았습니다. 수동 검토를 요청했지만 아무 답도 연락도 없었어요. 갓 오픈한 사이트에 붙은 억울한 분류 때문에 사업에 피해를 보고 있습니다."
+      ],
+      "text": "Falsely marks my website as a scam. Filed a request for manual check - nothing. I didn't get any replies or any communication whatsoever. My site is freshly launched and this false classification pinned on my site is hurting my business.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a775ba1c1de5ed1e6311cf6",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a775ba1c1de5ed1e6311cf6",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "tp-6a75cbb6",
@@ -852,179 +952,29 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-6a100dda",
+      "id": "st-ce5f31abb99d",
       "companyId": "ip2location",
       "company": "IP2Location",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2026-05-19",
+      "date": "2026-08-07",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Not correcting my ip usage type",
+      "title": "Wrong Infos and no respond from support",
       "titleI18n": [
-        "Not correcting my ip usage type",
-        "IP 사용 유형을 고쳐주지 않음"
+        "Wrong Infos and no respond from support",
+        "정보가 틀리고 지원팀도 답이 없음"
       ],
       "summary": [
-        "Says the usage type was never corrected and no reply came for four days, leaving the reviewer blocked on websites.",
-        "사용 유형이 고쳐지지 않고 4일째 답이 없어 일부 웹사이트에서 차단된 상태라고 말한다."
+        "According to the website, I am using an anonymous proxy and am located in a data centre. However, this is not correct. I use a private fibre-optic connection, not a proxy, and I am not located in a data centre. I have not received a reply to my enquiries to support, and nothing has been changed either. Do not use this service.",
+        "사이트에 따르면 저는 익명 프록시를 쓰고 데이터센터에 있는 걸로 나오는데 사실이 아닙니다. 프록시가 아닌 개인 광케이블 회선을 쓰고 데이터센터에 있지도 않아요. 지원팀 문의에는 답도 없고 아무것도 바뀌지 않았습니다. 쓰지 마세요."
       ],
-      "text": "Says the usage type was never corrected and no reply came for four days, leaving the reviewer blocked on websites.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6a100dda350a28b3c2d0fb72",
-      "listingUrl": "https://www.trustpilot.com/reviews/6a100dda350a28b3c2d0fb72",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-69861df0",
-      "companyId": "ip2location",
-      "company": "IP2Location",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-02-03",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Does not report accurate information",
-      "titleI18n": [
-        "Does not report accurate information",
-        "정확한 정보를 제공하지 않음"
-      ],
-      "summary": [
-        "After months of correction requests for usage types on its organisation's IPs, the support rep went silent for two weeks and nothing was fixed; reviewer says use a more reliable database.",
-        "조직 IP들의 사용 유형 정정을 오래 요청했지만 담당자가 2주간 답을 끊고 수정도 없었다며, 더 믿을 만한 DB를 쓰라고 권한다."
-      ],
-      "text": "After months of correction requests for usage types on its organisation's IPs, the support rep went silent for two weeks and nothing was fixed; reviewer says use a more reliable database.",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/69861df078648786f7a718a1",
-      "listingUrl": "https://www.trustpilot.com/reviews/69861df078648786f7a718a1",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6830268a",
-      "companyId": "ip2location",
-      "company": "IP2Location",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2025-05-23",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Please don't use their database",
-      "titleI18n": [
-        "Please don't use their database",
-        "이 회사 DB는 쓰지 마세요"
-      ],
-      "summary": [
-        "A hosting user says their IP was added to IP2Location's open-proxy database with no acknowledgement and support was slow to fix it.",
-        "호스팅 사용자가 자기 IP가 동의 없이 오픈 프록시 DB에 등록됐고 수정 지원도 느렸다고 주장한다."
-      ],
-      "text": "A hosting user says their IP was added to IP2Location's open-proxy database with no acknowledgement and support was slow to fix it.",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/6830268a908134943c3d2334",
-      "listingUrl": "https://www.trustpilot.com/reviews/6830268a908134943c3d2334",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-65db2683",
-      "companyId": "ip2location",
-      "company": "IP2Location",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2024-02-24",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Worst company for geolocating IPs",
-      "titleI18n": [
-        "Worst company for geolocating IPs",
-        "IP 위치 조회 최악의 회사"
-      ],
-      "summary": [
-        "Complains the database updates only once or twice a month and support answers with short, dismissive sentences.",
-        "DB가 한 달에 한두 번만 갱신되고 지원은 짧게 툭툭 끊는 답변만 준다고 불평한다."
-      ],
-      "text": "Complains the database updates only once or twice a month and support answers with short, dismissive sentences.",
+      "text": "According to the website, I am using an anonymous proxy and am located in a data centre. However, this is not correct. I use a private fibre-optic connection, not a proxy, and I am not located in a data centre. I have not received a reply to my enquiries to support, and nothing has been changed either. Do not use this service.",
       "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/65db268301bf23a2e09fdf37",
-      "listingUrl": "https://www.trustpilot.com/reviews/65db268301bf23a2e09fdf37",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-69f5fade",
-      "companyId": "ipgeolocation",
-      "company": "IPGeolocation",
-      "platform": "Trustpilot",
-      "rating": 1,
-      "date": "2026-04-12",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Very disappointing experience.",
-      "titleI18n": [
-        "Very disappointing experience.",
-        "매우 실망스러운 경험"
-      ],
-      "summary": [
-        "Alleges automatic plan upgrades and surcharges with \"Allow Surcharge Usage\" disabled, a $281 credit note that was never refunded, and API access suspended during a dispute; IPGeolocation replied disputing the account details.",
-        "추가 요금 허용을 꺼뒀는데도 자동 업그레이드와 과금이 이뤄졌고 281달러 크레딧 노트도 환불되지 않았으며 이의 제기 중 API가 정지됐다고 주장한다. IPGeolocation은 계정 기록이 다르다고 반박 답변했다."
-      ],
-      "text": "Alleges automatic plan upgrades and surcharges with \"Allow Surcharge Usage\" disabled, a $281 credit note that was never refunded, and API access suspended during a dispute; IPGeolocation replied disputing the account details.",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/69f5fadefb800238d49d4589",
-      "listingUrl": "https://www.trustpilot.com/reviews/69f5fadefb800238d49d4589",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "g2-ipgeo-12737085",
-      "companyId": "ipgeolocation",
-      "company": "IPGeolocation",
-      "platform": "G2",
-      "rating": 1,
-      "date": "2026-05-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "To avoid. Abusive billing",
-      "titleI18n": [
-        "To avoid. Abusive billing",
-        "피하세요, 횡포성 과금"
-      ],
-      "summary": [
-        "A 0/5 G2 review (shown as \"7 months ago\") says the service \"charges abusively and directly withdraws from your credit card without consent\".",
-        "G2에서 \"7개월 전\"으로 표시된 0/5 리뷰로, 동의 없이 신용카드에서 과금을 빼간다고 주장한다. (날짜는 상대 표기에서 추정)"
-      ],
-      "text": "A 0/5 G2 review (shown as \"7 months ago\") says the service \"charges abusively and directly withdraws from your credit card without consent\".",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/ipgeolocation/reviews/ipgeolocation-review-12737085",
-      "listingUrl": "https://www.g2.com/products/ipgeolocation/reviews/ipgeolocation-review-12737085",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "g2-ipgeo-12186695",
-      "companyId": "ipgeolocation",
-      "company": "IPGeolocation",
-      "platform": "G2",
-      "rating": 4,
-      "date": "2026-01-20",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "Easy Integration, Reliable but Pricey",
-      "titleI18n": [
-        "Easy Integration, Reliable but Pricey",
-        "통합은 쉽고 믿을 만하지만 비쌈"
-      ],
-      "summary": [
-        "A 4/5 G2 review (\"11 months ago\") likes how little code personalization needs and finds the API reliable, but calls it pricey.",
-        "G2 \"11개월 전\" 4/5 리뷰로, 개인화에 코드가 거의 필요 없고 API가 안정적이지만 가격이 비싸다고 평가한다. (날짜는 상대 표기에서 추정)"
-      ],
-      "text": "A 4/5 G2 review (\"11 months ago\") likes how little code personalization needs and finds the API reliable, but calls it pricey.",
-      "topic": "pricing",
-      "url": "https://www.g2.com/products/ipgeolocation/reviews/ipgeolocation-review-12186695",
-      "listingUrl": "https://www.g2.com/products/ipgeolocation/reviews/ipgeolocation-review-12186695",
-      "collectedAt": "2026-12-22"
+      "url": "https://www.trustpilot.com/reviews/6a75cbb68d674a5360c5901d",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a75cbb68d674a5360c5901d",
+      "collectedAt": "2026-12-24"
     },
     {
       "id": "tp-6a709949",
@@ -1052,79 +1002,79 @@
       "collectedAt": "2026-12-22"
     },
     {
-      "id": "tp-6385e7e5",
+      "id": "st-ed3493438294",
       "companyId": "ipdata",
       "company": "ipdata",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2022-11-25",
+      "date": "2026-08-03",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "ipdata.co support is lacking",
+      "title": "Abysmal Support and Unresolved Data Errors Impacting Our Customers",
       "titleI18n": [
-        "ipdata.co support is lacking",
-        "ipdata.co 지원이 부족함"
+        "Abysmal Support and Unresolved Data Errors Impacting Our Customers",
+        "형편없는 지원, 고쳐지지 않는 데이터 오류로 고객 피해"
       ],
       "summary": [
-        "A telecom user who supplied GeoFeed data says they received no reply or support, impacting their end customers.",
-        "GeoFeed 데이터를 제공했는데도 답이나 지원이 전혀 없어 자사 최종 고객에게 피해가 간다고 말한다."
+        "As an ISP, accurate geolocation data is essential ... We opened a correction request 41 days ago for an inaccurate location after taking lease of a new prefix. It took them 8 days just to send a generic reply stating the update would happen \"soon.\" Now, 33 days after that promise, the data remains incorrect and unresolved.",
+        "ISP로서 정확한 위치 데이터가 꼭 필요한데, 새 대역을 임대한 뒤 41일 전에 오류 정정을 요청했습니다. 8일 만에 \"곧 반영된다\"는 형식적 답변만 받았고, 약속에서 33일이 지난 지금도 데이터는 틀린 채입니다."
       ],
-      "text": "A telecom user who supplied GeoFeed data says they received no reply or support, impacting their end customers.",
+      "text": "As an ISP, accurate geolocation data is essential ... We opened a correction request 41 days ago for an inaccurate location after taking lease of a new prefix. It took them 8 days just to send a generic reply stating the update would happen \"soon.\" Now, 33 days after that promise, the data remains incorrect and unresolved.",
       "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6385e7e5b84cc27618fa68a8",
-      "listingUrl": "https://www.trustpilot.com/reviews/6385e7e5b84cc27618fa68a8",
-      "collectedAt": "2026-12-22"
+      "url": "https://www.trustpilot.com/reviews/6a709949d5552fb2ae0a45de",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a709949d5552fb2ae0a45de",
+      "collectedAt": "2026-12-24"
     },
     {
-      "id": "tp-69854054",
-      "companyId": "abstractapi",
-      "company": "Abstract API",
+      "id": "st-3c1ad0e85bda",
+      "companyId": "maxmind",
+      "company": "MaxMind GeoIP",
+      "platform": "GitHub",
+      "rating": 2,
+      "date": "2026-07-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "MMDB output has wrong networks / defaults to GB (0.0.0.0/1 or ::/3) while CSV + JSON are correct",
+      "titleI18n": [
+        "MMDB output has wrong networks / defaults to GB (0.0.0.0/1 or ::/3) while CSV + JSON are correct",
+        "CSV·JSON은 맞는데 MMDB 출력은 GB로 잘못 나옴"
+      ],
+      "summary": [
+        "After generating the GeoI3-Lite database: - CSV and JSON contain correct entries (e.g. 105.112.225.0/24 → NG) - The generated MMDB returns wrong data (usually falls back to 0.0.0.0/1 or ::/3 → GB)",
+        "GeoI3-Lite 데이터베이스를 만든 뒤 CSV와 JSON에는 맞는 값(예: 105.112.225.0/24 → NG)이 들어가지만, 생성된 MMDB는 0.0.0.0/1이나 ::/3으로 떨어지며 GB로 잘못된 데이터를 돌려줍니다."
+      ],
+      "text": "After generating the GeoI3-Lite database: - CSV and JSON contain correct entries (e.g. 105.112.225.0/24 → NG) - The generated MMDB returns wrong data (usually falls back to 0.0.0.0/1 or ::/3 → GB)",
+      "topic": "reliability",
+      "url": "https://github.com/maxmind/mmdbwriter/issues/221",
+      "listingUrl": "https://github.com/maxmind/mmdbwriter/issues/221",
+      "collectedAt": "2026-12-24"
+    },
+    {
+      "id": "st-8b5b75ce38ad",
+      "companyId": "ipqualityscore",
+      "company": "IPQualityScore",
       "platform": "Trustpilot",
       "rating": 1,
-      "date": "2026-02-06",
+      "date": "2026-07-04",
       "dateBasis": "published",
       "kind": "review",
       "origin": "public_review_listing",
-      "title": "Impossible to unsubscribe.",
+      "title": "Defamation law suits likely",
       "titleI18n": [
-        "Impossible to unsubscribe.",
-        "구독 해지가 불가능"
+        "Defamation law suits likely",
+        "명예훼손 소송감"
       ],
       "summary": [
-        "The single sentence review: \"Impossible to unsubscribe.\"",
-        "\"구독 해지가 불가능하다\"는 한 문장 리뷰다."
+        "If you use IPQS data to make decisions to NOT provide services then be prepared for law suits (or class action law suits) for defamation. IPQS data is at best VERY poorly inferred from the weakest of data or at worst simply made up.",
+        "IPQS 데이터로 서비스 거부 결정을 내린다면 명예훼손 소송을 각오해야 합니다. IPQS 데이터는 최선의 경우 아주 빈약한 근거로 추측한 것이고, 최악의 경우는 지어낸 것입니다."
       ],
-      "text": "The single sentence review: \"Impossible to unsubscribe.\"",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/698540540899d2cc8d3cc736",
-      "listingUrl": "https://www.trustpilot.com/reviews/698540540899d2cc8d3cc736",
-      "collectedAt": "2026-12-22"
-    },
-    {
-      "id": "tp-6983a37a",
-      "companyId": "abstractapi",
-      "company": "Abstract API",
-      "platform": "Trustpilot",
-      "rating": 5,
-      "date": "2026-02-04",
-      "dateBasis": "published",
-      "kind": "review",
-      "origin": "public_review_listing",
-      "title": "We’ve been using AbstractAPI in…",
-      "titleI18n": [
-        "We’ve been using AbstractAPI in…",
-        "AbstractAPI를 실서비스에 쓰고 있습니다…"
-      ],
-      "summary": [
-        "Says AbstractAPI is consistently solid in production risk/fraud workflows, with quick setup, clear docs and reliable performance.",
-        "리스크·사기 대응 실서비스에서 AbstractAPI가 꾸준히 안정적이며 설정이 빠르고 문서가 명확하고 성능이 믿을 만하다고 평가한다."
-      ],
-      "text": "Says AbstractAPI is consistently solid in production risk/fraud workflows, with quick setup, clear docs and reliable performance.",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/6983a37a265a1986ba31759a",
-      "listingUrl": "https://www.trustpilot.com/reviews/6983a37a265a1986ba31759a",
-      "collectedAt": "2026-12-22"
+      "text": "If you use IPQS data to make decisions to NOT provide services then be prepared for law suits (or class action law suits) for defamation. IPQS data is at best VERY poorly inferred from the weakest of data or at worst simply made up.",
+      "topic": "trust",
+      "url": "https://www.trustpilot.com/reviews/6a12c5b4df9f92516405f6c3",
+      "listingUrl": "https://www.trustpilot.com/reviews/6a12c5b4df9f92516405f6c3",
+      "collectedAt": "2026-12-24"
     }
   ],
   "competitorRatings": [
@@ -1286,11 +1236,10 @@
     "checkedAt": "2026-12-22",
     "pages": [],
     "counts": {
+      "ipqualityscore": 4,
       "maxmind": 7,
-      "ip2location": 6,
-      "ipgeolocation": 3,
-      "ipdata": 2,
-      "abstractapi": 2
+      "ip2location": 8,
+      "ipdata": 2
     }
   },
   "brandLogos": {

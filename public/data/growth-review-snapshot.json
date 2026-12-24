@@ -84,160 +84,6 @@
   ],
   "reviews": [
     {
-      "id": "tp-675ff009",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/675ff00949e185d268fc77c9",
-      "rating": 5,
-      "titleI18n": [
-        "IPINFO is the best option",
-        "IPINFO가 최고의 선택"
-      ],
-      "summary": [
-        "A hobbyist coder says IPinfo is the best option if you know what you need it for, because it returns a quick JSON response.",
-        "취미로 코딩하는 사용자는 용도만 알면 빠른 JSON 응답을 돌려주는 IPINFO가 최고의 선택이라고 말한다."
-      ]
-    },
-    {
-      "id": "tp-65e6ec57",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/65e6ec57d86fde7aa8c45898",
-      "rating": 5,
-      "titleI18n": [
-        "Great networking snapshot free features.",
-        "무료 기능으로 네트워킹 현황을 한눈에"
-      ],
-      "summary": [
-        "Recommends the free service as a useful networking snapshot and pushes back on the one-star reviews it considers misinformed.",
-        "무료 서비스가 네트워킹 현황을 한눈에 보여준다며 추천하고, 오해에서 나온 1점 리뷰들을 반박한다."
-      ]
-    },
-    {
-      "id": "tp-65dc80fc",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/65dc80fc17ce385d21258286",
-      "rating": 5,
-      "titleI18n": [
-        "My go-to site",
-        "늘 찾게 되는 사이트"
-      ],
-      "summary": [
-        "Leaves five stars to counter the silly one-star reviews, calling it a great, accurate and easy-to-use service.",
-        "터무니없는 1점 리뷰에 맞서 5점을 남기며 훌륭하고 정확하고 쓰기 쉬운 서비스라고 평가한다."
-      ]
-    },
-    {
-      "id": "tp-6553c1e0",
-      "topic": "other",
-      "url": "https://www.trustpilot.com/reviews/6553c1e0ecde59f346717643",
-      "rating": 1,
-      "titleI18n": [
-        "RUN FAR AWAY!",
-        "당장 도망쳐라!"
-      ],
-      "summary": [
-        "A confused reviewer blames \"ip info\" for an APN change and data/identity loss, a complaint unrelated to the IP data service.",
-        "혼란스러운 리뷰어가 APN 변경과 데이터·신원 피해를 \"ip info\" 탓으로 돌리지만 IP 데이터 서비스와 무관한 내용이다."
-      ]
-    },
-    {
-      "id": "tp-64ef6e24",
-      "topic": "trust",
-      "url": "https://www.trustpilot.com/reviews/64ef6e246e4a1d9edab5f145",
-      "rating": 1,
-      "titleI18n": [
-        "My ip address blocked",
-        "내 IP 주소가 차단됨"
-      ],
-      "summary": [
-        "Reviewer complains their IP address was blocked; IPinfo replied that it does not block or operate IP addresses and only provides contextual IP data.",
-        "IP가 차단됐다고 항의하는 리뷰에 IPinfo가 자신들은 IP를 차단하거나 운영하지 않고 IP 데이터만 제공한다고 답했다."
-      ]
-    },
-    {
-      "id": "tp-640aef5d",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/640aef5d5a8b24212d29a32c",
-      "rating": 5,
-      "titleI18n": [
-        "Free, useful service",
-        "무료로 유용한 서비스"
-      ],
-      "summary": [
-        "Praises the useful free tier, the simple start and the responsive, helpful support.",
-        "유용한 무료 플랜과 간단한 시작, 응답 빠르고 친절한 지원을 칭찬한다."
-      ]
-    },
-    {
-      "id": "tp-620eefd2",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/620eefd2441cb9c2473c98b3",
-      "rating": 5,
-      "titleI18n": [
-        "IPInfo Recommendation",
-        "IPInfo 추천"
-      ],
-      "summary": [
-        "Finds fraud detection data, GeoIP and provider information conveniently available all in one place.",
-        "사기 탐지 데이터, GeoIP, 통신사 정보를 한곳에서 편하게 볼 수 있다고 평가한다."
-      ]
-    },
-    {
-      "id": "tp-6176a124",
-      "topic": "value",
-      "url": "https://www.trustpilot.com/reviews/6176a124234f1b1fe5641034",
-      "rating": 5,
-      "titleI18n": [
-        "Quality products/services",
-        "양질의 제품/서비스"
-      ],
-      "summary": [
-        "Says IPinfo offers a wide range of quality products and services that help improve your own company.",
-        "자사 서비스를 개선하는 데 도움이 되는 다양한 고품질 제품과 서비스를 제공한다고 평가한다."
-      ]
-    },
-    {
-      "id": "tp-6130ef6e",
-      "topic": "support",
-      "url": "https://www.trustpilot.com/reviews/6130ef6e9c391649d85074d7",
-      "rating": 5,
-      "titleI18n": [
-        "Awesome service, very helpful and understanding support",
-        "훌륭한 서비스, 매우 친절하고 이해심 많은 지원"
-      ],
-      "summary": [
-        "A startup that needed VPN/privacy checks says IPinfo understood its budget problem and granted 10k privacy API requests per month.",
-        "VPN·프라이버시 조회가 필요했던 스타트업이 IPinfo가 예산 사정을 이해하고 월 1만 건의 프라이버시 API 요청을 지원했다고 말한다."
-      ]
-    },
-    {
-      "id": "tp-60db15e0",
-      "topic": "reliability",
-      "url": "https://www.trustpilot.com/reviews/60db15e0f9f487073c6e1ef0",
-      "rating": 5,
-      "titleI18n": [
-        "Clean, Accurate, and Easy Domain Data",
-        "깔끔하고 정확하며 쉬운 도메인 데이터"
-      ],
-      "summary": [
-        "Calls the Host.io domain data easy to use and less noisy, with a higher share of real businesses than other sources reviewed.",
-        "Host.io 도메인 데이터가 쓰기 쉽고 잡음이 적으며 검토한 다른 소스보다 실제 기업 비중이 높다고 평가한다."
-      ]
-    },
-    {
-      "id": "tp-65df313b",
-      "topic": "pricing",
-      "url": "https://www.trustpilot.com/reviews/65df313bd5ccd4920655aa05",
-      "rating": 1,
-      "titleI18n": [
-        "Expensive and not reliable",
-        "비싸고 믿을 수 없음"
-      ],
-      "summary": [
-        "A one-star rating titled \"Expensive and not reliable\"; the page showed no written review body.",
-        "\"비싸고 믿을 수 없다\"는 제목의 1점 평가로, 페이지에 리뷰 본문은 표시되지 않았다."
-      ]
-    },
-    {
       "id": "capterra-markiian",
       "topic": "reliability",
       "url": "https://www.capterra.com/p/227725/IPinfo/",
@@ -249,104 +95,6 @@
       "summary": [
         "A SOC analyst values the accuracy of IP location data for security work on anomalous authentications, noting occasional false VPN positives.",
         "SOC 분석가는 비정상 인증 관련 보안 업무에서 IP 위치 정확도를 높이 평가하되 VPN 오탐이 이따금 있다고 언급한다."
-      ]
-    },
-    {
-      "id": "capterra-kevin",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Accurate, Easy API Testing with a Handy Dashboard",
-        "정확하고 쉬운 API 테스트, 편리한 대시보드"
-      ],
-      "summary": [
-        "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
-        "1년 미만 사용한 개발자가 정확한 데이터, 쉬운 API 테스트, 편리한 대시보드를 장점으로 꼽는다."
-      ]
-    },
-    {
-      "id": "capterra-jesse",
-      "topic": "value",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Everything I could want in an IP data provider!",
-        "IP 데이터 제공자에게 바랄 게 다 있는 서비스"
-      ],
-      "summary": [
-        "A founder of 3-5 years loves the company data endpoints as powerful and data-rich, and finds the API simple with nothing to dislike.",
-        "3~5년 사용한 창업자는 기업 데이터 엔드포인트가 강력하고 데이터가 풍부하며 API가 단순해 단점이 없다고 평가한다."
-      ]
-    },
-    {
-      "id": "capterra-brock",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Quick and Easy. Reliable",
-        "빠르고 쉽고 믿을 수 있음"
-      ],
-      "summary": [
-        "A food-production CEO says the service is super reliable and always up, with nothing to dislike.",
-        "식품 생산업 CEO가 매우 안정적이고 늘 작동하며 불만이 없다고 평가한다."
-      ]
-    },
-    {
-      "id": "capterra-benjamin",
-      "topic": "pricing",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "THE ROCK",
-        "반석 같은 서비스"
-      ],
-      "summary": [
-        "A retailer says it is very solid and consistently reliable, but is weighing the price against other more accessible apps; misses a Chrome extension.",
-        "소매업 사장은 일관되게 믿을 만하지만 더 접근성 좋은 다른 앱들과 가격을 저울질 중이며 Chrome 확장이 없다고 아쉬워한다."
-      ]
-    },
-    {
-      "id": "capterra-mike",
-      "topic": "reliability",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Clean, Accurate and Easy Domain Data",
-        "깔끔하고 정확하며 쉬운 도메인 데이터"
-      ],
-      "summary": [
-        "A VC/PE CTO uses Host.io domain data to populate a private company database and finds it cleaner, with more real businesses than other sources.",
-        "벤처캐피털 CTO가 비상장 기업 DB 구축에 Host.io 도메인 데이터를 쓰며 다른 소스보다 잡음이 적고 실제 기업이 많다고 평가한다."
-      ]
-    },
-    {
-      "id": "capterra-mariappan",
-      "topic": "onboarding",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Good software to track IP",
-        "IP 추적에 좋은 소프트웨어"
-      ],
-      "summary": [
-        "Likes the IP tracking and country-based features but says the API is hard to integrate and sometimes does not work properly on .NET websites.",
-        "IP 추적과 국가 기반 기능은 좋아하지만 API 통합이 어렵고 .NET 웹사이트에서 종종 제대로 작동하지 않는다고 말한다."
-      ]
-    },
-    {
-      "id": "capterra-tom",
-      "topic": "support",
-      "url": "https://www.capterra.com/p/227725/IPinfo/",
-      "rating": 5,
-      "titleI18n": [
-        "Great team - great support really go out of their way to help",
-        "훌륭한 팀, 지원이 정말 적극적으로 도와줌"
-      ],
-      "summary": [
-        "Says redirects were vital and real-time data gave valuable insight, but warns you definitely need technical help for deployment.",
-        "리다이렉트가 핵심이었고 실시간 데이터가 큰 인사이트를 줬지만, 배포에는 기술 지원이 꼭 필요하다고 경고한다."
       ]
     },
     {
@@ -364,17 +112,227 @@
       ]
     },
     {
-      "id": "g2-ipinfo-benny-m",
+      "id": "st-8c6ca6254f2d",
       "topic": "reliability",
-      "url": "https://www.g2.com/products/ip-info-ipinfo/reviews?page=8",
-      "rating": 4,
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "rating": 5,
       "titleI18n": [
-        "Make my task easy as Network Administrator",
-        "네트워크 관리자 업무를 수월하게"
+        "Accurate IP Location Detection You Can Trust",
+        "믿고 쓰는 정확한 IP 위치 탐지"
       ],
       "summary": [
-        "An enterprise network engineer uses IPinfo to identify foreign IPs on the corporate network and decide which sites and countries clients can reach; found nothing unusable even on the free account.",
-        "대기업 네트워크 엔지니어가 사내망의 해외 IP를 식별하고 접근 가능한 사이트·국가를 판단하는 데 쓰며, 무료 계정에서도 못 쓸 기능이 없다고 평가한다."
+        "What do you like best about IPinfo? Appreciate the accuracy of IP locations! What do you dislike about IPinfo? Some False Positives here and there about VPN usage, however not that often!",
+        "IP 위치 정확도가 좋습니다. VPN 사용과 관련해 가끔 오탐이 있긴 하지만 자주 있는 일은 아니에요. 비정상 인증 같은 보안 문제를 해결하는 데 도움이 됩니다."
+      ]
+    },
+    {
+      "id": "capterra-kevin",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/",
+      "rating": 5,
+      "titleI18n": [
+        "Accurate, Easy API Testing with a Handy Dashboard",
+        "정확하고 쉬운 API 테스트, 편리한 대시보드"
+      ],
+      "summary": [
+        "A developer using it for under a year highlights accurate data, easy API testing and a handy dashboard.",
+        "1년 미만 사용한 개발자가 정확한 데이터, 쉬운 API 테스트, 편리한 대시보드를 장점으로 꼽는다."
+      ]
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "topic": "onboarding",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Accurate, Easy API Testing with a Handy Dashboard",
+        "대시보드 덕에 정확한 데이터와 쉬운 API 테스트"
+      ],
+      "summary": [
+        "I like the accuracy and how easy it is to test the APIs, and having a dashboard is a nice addition as well. What do you dislike about IPinfo? Feature flags require contacting support to get access.",
+        "정확하고 API 테스트도 쉬워요. 대시보드가 있는 것도 좋습니다. 다만 피처 플래그는 지원팀에 문의해야 열어줍니다."
+      ]
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "topic": "pricing",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Accurate ISP and Location Data with No Issues So Far",
+        "아직까지 문제없는 정확한 ISP·위치 데이터"
+      ],
+      "summary": [
+        "No issues so far. It’s accurate with ISP info and their location data. What do you dislike about IPinfo? Sometimes it’s unreliable on mobile IPs. Sometimes key data is paywalled, which makes it harder to use when I need full access.",
+        "지금까지 문제는 없고 ISP 정보와 위치 데이터가 정확합니다. 다만 모바일 IP에서는 가끔 불안정하고, 핵심 데이터 일부가 유료라 전체 접근이 필요할 때 불편합니다."
+      ]
+    },
+    {
+      "id": "st-cb8a9d831bac",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/csharp/issues/44",
+      "rating": 2,
+      "titleI18n": [
+        "Detect the API tier",
+        "연동 프로그램이 API 등급을 알 수 없다"
+      ],
+      "summary": [
+        "How can the tier - Lite, Core, Plus - be detected by the software that integrates with IPInfo but has no idea what the actual user is subscribed for? ... You put the onus of knowing the tier ... on the integration developer and the actual user.",
+        "연동 소프트웨어가 사용자가 Lite·Core·Plus 중 어느 등급인지 알 방법이 없습니다. IPResponse가 등급에 따라 다른 모델을 돌려줘서 등급을 알아내는 로직을 따로 만들어야 합니다. 등급을 아는 책임이 연동 개발자와 사용자에게 넘어갑니다."
+      ]
+    },
+    {
+      "id": "st-8c6ca6254f2d",
+      "topic": "value",
+      "url": "https://www.capterra.com/p/227725/IPinfo/reviews/",
+      "rating": 5,
+      "titleI18n": [
+        "Great API Data and Geolocation Services",
+        "훌륭한 API 데이터와 지오로케이션 서비스"
+      ],
+      "summary": [
+        "I like the api data and the geolocation services What do you dislike about IPinfo? anything i like everything about this service",
+        "API 데이터와 지오로케이션 서비스가 마음에 들어요. 아쉬운 점은 없고 이 서비스의 모든 게 좋습니다."
+      ]
+    },
+    {
+      "id": "st-88d5556dd29b",
+      "topic": "value",
+      "url": "https://news.ycombinator.com/item?id=50817018",
+      "rating": 5,
+      "titleI18n": [
+        "A fond IPinfo user thanks the team for the State of the Internet report",
+        "IPinfo 오래된 사용자가 전하는 감사 인사"
+      ],
+      "summary": [
+        "This is quite impressive! As a fond user of IPinfo, thanks for your service!!",
+        "정말 인상적이네요! IPinfo를 애용하는 사용자로서 감사 인사를 전합니다!!"
+      ]
+    },
+    {
+      "id": "st-a874b1268285",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/cli/issues/259",
+      "rating": 2,
+      "titleI18n": [
+        "/releases/latest resolves to a per-binary tag (currently range2ip), not the suite version",
+        "releases/latest가 전체 버전이 아닌 개별 바이너리 태그를 가리킴"
+      ],
+      "summary": [
+        "GitHub picks the most recently published non-prerelease release as \"latest\", so https://github.com/ipinfo/cli/releases/latest currently redirects to range2ip-3.3.4. Downstream tooling that resolves the version from that redirect (a common packaging pattern) gets the wrong tag and cannot reliably locate ipinfo_<version>_linux_amd64.tar.gz.",
+        "바이너리마다 릴리스를 따로 내다 보니 GitHub이 가장 최근 릴리스를 latest로 잡아 releases/latest가 range2ip-3.3.4로 넘어갑니다. 이 리다이렉트로 버전을 읽는 배포 도구는 엉뚱한 태그를 받아 설치 파일을 찾지 못합니다."
+      ]
+    },
+    {
+      "id": "st-d0d1ee4b410e",
+      "topic": "reliability",
+      "url": "https://news.ycombinator.com/item?id=50376930",
+      "rating": 2,
+      "titleI18n": [
+        "Is ipinfo.io's residential proxy flag reliable, or a false positive?",
+        "IPinfo의 주거용 프록시 판별, 믿어도 되나?"
+      ],
+      "summary": [
+        "I'd like to know how to reliably detect whether a machine serves as a residential proxy. For example, ipinfo.io flags any ProtonVPN connection from my machine as residential proxy but how do I know it's not a false positive?",
+        "어떤 머신이 주거용 프록시인지 안정적으로 탐지하는 방법이 궁금합니다. 예를 들어 ipinfo.io는 제 컴퓨터의 ProtonVPN 연결을 모두 주거용 프록시로 표시하는데, 이게 오탐이 아니라는 걸 어떻게 알 수 있을까요?"
+      ]
+    },
+    {
+      "id": "st-1ecf17ff3b30",
+      "topic": "reliability",
+      "url": "https://news.ycombinator.com/item?id=50373285",
+      "rating": 2,
+      "titleI18n": [
+        "ipinfo.io data page flashes a stretched image on load",
+        "IPinfo 데이터 페이지 로딩 때 커다란 이미지가 번쩍"
+      ],
+      "summary": [
+        "Freaky. They have a page explaining the concept (https://ipinfo.io/data/residential-proxy); when I checked it, there was a FOUC showing a full-screen, stretched image of what I think was Dario Amodei's face.",
+        "황당하네요. 개념 설명 페이지(ipinfo.io/data/residential-proxy)를 열어보니 로딩 중에 화면 가득 늘어난 이미지가 번쩍였는데, 아마 다리오 아모데이 얼굴 같았습니다."
+      ]
+    },
+    {
+      "id": "st-235fab7e6898",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/java/issues/67",
+      "rating": 2,
+      "titleI18n": [
+        "Response is never closed when the API returns 429, leaking connections",
+        "API가 429를 돌려줄 때 응답을 닫지 않아 커넥션이 샘"
+      ],
+      "summary": [
+        "BaseRequest.handleRequest throws RateLimitedException on a 429 without closing the Response. OkHttp never gets the connection back... We hit this when our account ran past its monthly quota. Every lookup came back 429",
+        "API가 429를 반환하면 RateLimitedException을 던지면서 Response를 닫지 않아 OkHttp가 커넥션을 돌려받지 못합니다. 월 할당량을 넘겨 모든 조회가 429가 되면서 커넥션 누수 경고가 쏟아졌습니다."
+      ]
+    },
+    {
+      "id": "st-790d7d3acfa0",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/cli/issues/256",
+      "rating": 2,
+      "titleI18n": [
+        "Powershell script is having code error which leads to execution file not found error",
+        "PowerShell 설치 스크립트 오류로 실행 파일을 찾지 못함"
+      ],
+      "summary": [
+        "While installing the CLI using the powershell, following is the code snippet order that it is executed. - Download from Github - Unblock the zipfile (any signature problems disappear) - unzip the downloaded zip into the destination folder LOCALAPPDATA\\ipinfo",
+        "PowerShell로 CLI를 설치하는데 스크립트 오류가 나서 실행 파일을 찾지 못하는 오류가 납니다. 다운로드 후 압축 해제, 기존 ipinfo.exe 삭제, 이름 변경 순서에서 문제가 생깁니다."
+      ]
+    },
+    {
+      "id": "st-f247e75b2619",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/mmdbctl/issues/54",
+      "rating": 2,
+      "titleI18n": [
+        "macos installer assumes darwin_amd64 for all Mac installs",
+        "macOS 설치 프로그램이 모든 Mac을 Intel용으로 가정"
+      ],
+      "summary": [
+        "I upgraded the other day and mmdbctl stopped working with a bad CPU type in executable: mmdbctl error message. Apparently in the upgrade Rosetta gets uninstalled, and can be reinstalled, but it's probably a good idea to make the Mac installer a bit more flexible.",
+        "Apple Silicon Mac에서 업데이트 후 mmdbctl이 \"bad CPU type in executable\" 오류로 동작을 멈췄습니다. 설치 프로그램이 darwin_amd64만 가정하고 있어서 더 유연하게 바꿀 필요가 있습니다."
+      ]
+    },
+    {
+      "id": "st-f17cd3b2d8a3",
+      "topic": "reliability",
+      "url": "https://github.com/ipinfo/cli/issues/255",
+      "rating": 1,
+      "titleI18n": [
+        "quota crashing cli on >100% usage (coming from API?)",
+        "할당량 100%를 넘으면 CLI가 패닉으로 죽음"
+      ],
+      "summary": [
+        "ipinfo cli 3.3.2 got this today after a fat-fingered query for a /16 subnet resulted in 65k+ queries being sent to the API before I could hit ^c note the 101% of total 50000 used line... panic: strings: negative Repeat count",
+        "실수로 /16 서브넷을 조회해 6만5천 건 넘는 요청이 나가면서 할당량이 101%가 됐고, CLI가 \"strings: negative Repeat count\" 패닉으로 죽었습니다."
+      ]
+    },
+    {
+      "id": "st-1e9b99ba7ec1",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/python/issues/136",
+      "rating": 2,
+      "titleI18n": [
+        "Add snake_cased function aliases in __init__.py",
+        "파이썬 함수명이 snake_case가 아니라 불편"
+      ],
+      "summary": [
+        "The standard naming convention for Python function names is snake_case, as stated in Python's official style guide. Currently, the functions in __init__.py use lowerCamelCase (aka mixedCase)",
+        "파이썬 공식 스타일 가이드는 함수명에 snake_case를 쓰도록 하는데, 이 라이브러리의 함수들은 lowerCamelCase를 쓰고 있어 snake_case 별칭을 추가해 달라는 요청입니다."
+      ]
+    },
+    {
+      "id": "st-173641ec7cb3",
+      "topic": "onboarding",
+      "url": "https://github.com/ipinfo/rails/issues/20",
+      "rating": 1,
+      "titleI18n": [
+        "Initialization fails in Rails 8.1.3 with ArgumentError: wrong number of arguments (given 3, expected 1..2)",
+        "Rails 8.1.3에서 초기화 오류로 배포 실패"
+      ],
+      "summary": [
+        "Deploying a new (rewritten) app to Heroku I get the following: ArgumentError: wrong number of arguments (given 3, expected 1..2) (ArgumentError)",
+        "새로 만든 앱을 Heroku에 배포하니 \"wrong number of arguments (given 3, expected 1..2)\" ArgumentError가 나면서 ipinfo-rails 초기화가 실패합니다."
       ]
     }
   ]
